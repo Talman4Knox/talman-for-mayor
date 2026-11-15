@@ -1,0 +1,32 @@
+{
+  "platform": {
+    "eyebrow": "The platform",
+    "title": "Unity. Safety. Prosperity.",
+    "intro": "What Jeff Talman will do as Mayor of Knoxville, pillar by pillar."
+  },
+  "strategy": {
+    "eyebrow": "Strategy & policy",
+    "title": "How the plan gets done",
+    "intro": "Policy briefs behind each promise: the problem, the plan, and what Jeff will do in his first 100 days."
+  },
+  "blog": {
+    "eyebrow": "Jeff's blog",
+    "title": "Philosophy & practicality",
+    "intro": "Regular notes from Jeff on the ideas behind the campaign and how they work in practice."
+  },
+  "news": {
+    "eyebrow": "Newsroom",
+    "title": "Campaign news",
+    "intro": "Announcements, events and press coverage from the Talman for Mayor campaign."
+  },
+  "appointees": {
+    "eyebrow": "Appointees",
+    "title": "The team Jeff will build",
+    "intro": "A mayor is only as good as the people he puts in charge. These are the key roles Jeff will fill, and what he's looking for in each."
+  },
+  "support": {
+    "eyebrow": "Support",
+    "title": "Be part of the change",
+    "intro": "Volunteer, donate, put up a yard sign or tell Jeff your Neighbor Challenge story."
+  }
+}

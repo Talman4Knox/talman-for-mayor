@@ -1,0 +1,39 @@
+{
+  "title": "Jeff Talman for Mayor",
+  "kicker": "City of Knoxville · 2027",
+  "tagline": [
+    "Unity",
+    "Safety",
+    "Prosperity"
+  ],
+  "slogan": "The Change We Need.",
+  "show_draft_banner": true,
+  "draft_banner": "Draft site for internal review. Quotes, blog posts and news items are placeholders until Jeff approves them.",
+  "donate_url": "https://secure.anedot.com/REPLACE-WITH-CAMPAIGN-LINK",
+  "info_email": "info@talmanformayor.com",
+  "press_email": "press@talmanformayor.com",
+  "paid_for": "Paid for by Campaign to Elect Jeff Talman · Ernie Roberts, Treasurer",
+  "footer_line": "TalmanForMayor.com · Knoxville, Tennessee",
+  "social": [
+    {
+      "network": "Facebook",
+      "url": "https://www.facebook.com/TalmanForMayor"
+    },
+    {
+      "network": "Instagram",
+      "url": "https://www.instagram.com/talmanformayor"
+    },
+    {
+      "network": "X",
+      "url": "https://x.com/talmanformayor"
+    },
+    {
+      "network": "YouTube",
+      "url": "https://www.youtube.com/@talmanformayor"
+    },
+    {
+      "network": "TikTok",
+      "url": "https://www.tiktok.com/@talmanformayor"
+    }
+  ]
+}

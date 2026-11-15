@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Platform
+permalink: /platform/
+pageKey: platform
+---
+<div class="wrap">
+{%- for p in pillars.pillars %}
+  <div class="plat" id="{{ p.name | slugify }}">
+    <div class="plat-label"><div class="bar"></div><h2>{{ p.name }}</h2><p>{{ p.platform_intro }}</p></div>
+    <div class="commit">
+      {%- for c in p.commitments %}<div><b>{{ c.title }}</b><p>{{ c.text }}</p></div>{% endfor %}
+    </div>
+  </div>
+{%- endfor %}
+</div>

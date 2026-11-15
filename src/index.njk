@@ -1,0 +1,90 @@
+---
+layout: base.njk
+---
+{%- for s in home.sections %}
+{%- if s.type == "hero" %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">{{ site.kicker }}</span>
+      <h1 style="margin:0"><img class="hero-art" src="{{ s.logo or '/assets/sign-top.svg' }}" alt="{{ site.title }}" width="1746" height="728"></h1>
+      <div class="rules" aria-hidden="true"><span></span><span></span></div>
+      <div class="tagbar">{% for t in site.tagline %}{{ t }}{% if not loop.last %} <i>•</i> {% endif %}{% endfor %}</div>
+      {% if s.show_slogan %}<span class="slogan">{{ site.slogan }}</span>{% endif %}
+      <p class="hero-lede">{{ s.lede }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="{{ s.primary_link }}">{{ s.primary_label }}</a>
+        <a class="btn btn-ghost" href="{{ s.secondary_link }}">{{ s.secondary_label }}</a>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="{{ s.photo }}" alt="{{ s.photo_alt }}"></div>
+  </div>
+</section>
+{%- elif s.type == "quotes" %}
+<section>
+  <div class="wrap">
+    <span class="eyebrow">{{ s.eyebrow }}</span>
+    <h2 style="margin-top:10px">{{ s.heading }}</h2>
+    <div class="quotes">
+      {%- for q in s.quotes %}
+      <figure class="quote"><blockquote>“{{ q.text }}”</blockquote><cite>{{ q.by }}</cite></figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- elif s.type == "pillars" %}
+<section>
+  <div class="wrap">
+    <span class="eyebrow">{{ s.eyebrow }}</span>
+    <h2 style="margin-top:10px">{{ s.heading }}</h2>
+    <div class="pillars">
+      {%- for p in pillars.pillars %}
+      <article class="pillar">
+        <span class="num">{{ "0" + loop.index if loop.index < 10 else loop.index }}</span>
+        <h3>{{ p.name }}</h3>
+        <p class="sum">{{ p.summary }}</p>
+        <ul>{% for pt in p.home_points %}<li>{{ pt }}</li>{% endfor %}</ul>
+        <a class="more" href="/platform/#{{ p.name | slugify }}">More on {{ p.name | lower }} →</a>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- elif s.type == "challenge" %}
+<section class="challenge">
+  <div class="wrap challenge-grid">
+    <div style="display:grid;gap:18px">
+      <span class="eyebrow">{{ s.eyebrow }}</span>
+      <h2>{{ s.heading }}</h2>
+      <p class="measure">{{ s.body }}</p>
+      <div><a class="btn btn-red" href="{{ s.button_link }}">{{ s.button_label }}</a></div>
+    </div>
+    <ol class="steps">{% for st in s.steps %}<li>{{ st }}</li>{% endfor %}</ol>
+  </div>
+</section>
+{%- elif s.type == "social" %}
+<section>
+  <div class="wrap" style="display:grid;gap:20px">
+    <span class="eyebrow">{{ s.eyebrow }}</span>
+    <h2>{{ s.heading }}</h2>
+    {% set light = false %}{% set compact = false %}{% include "social.njk" %}
+  </div>
+</section>
+{%- elif s.type == "text_image" %}
+<section>
+  <div class="wrap textimg{% if s.image_side == 'left' %} flip{% endif %}">
+    <div style="display:grid;gap:16px">
+      {% if s.eyebrow %}<span class="eyebrow">{{ s.eyebrow }}</span>{% endif %}
+      <h2>{{ s.heading }}</h2>
+      <div class="prose" style="font-size:18px">{{ s.body | md | safe }}</div>
+      {% if s.button_label %}<div><a class="btn btn-red" href="{{ s.button_link }}">{{ s.button_label }}</a></div>{% endif %}
+    </div>
+    {% if s.image %}<img src="{{ s.image }}" alt="{{ s.image_alt }}">{% else %}<div></div>{% endif %}
+  </div>
+</section>
+{%- elif s.type == "banner" %}
+<section class="cta-band" style="padding:40px 0">
+  <div class="wrap"><h2>{{ s.heading }}</h2>{% if s.button_label %}<a class="btn btn-navy" href="{{ s.button_link }}">{{ s.button_label }}</a>{% endif %}</div>
+</section>
+{%- endif %}
+{%- endfor %}

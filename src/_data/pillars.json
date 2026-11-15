@@ -1,0 +1,115 @@
+{
+  "pillars": [
+    {
+      "name": "Unity",
+      "summary": "A high-trust city where neighbors, the County and the State pull in the same direction.",
+      "home_points": [
+        "Civic engagement and neighborhood pride, block by block",
+        "Real alignment with Knox County and the State of Tennessee",
+        "Transparency and accountability from City Hall",
+        "Growing together, so every part of the city shares the gains"
+      ],
+      "platform_intro": "Knoxville works best as a high-trust city. Jeff will lead with neighborliness and govern in the open.",
+      "commitments": [
+        {
+          "title": "Civic engagement",
+          "text": "The Neighbor Challenge, open town halls and real ways for residents to shape decisions."
+        },
+        {
+          "title": "Growing together",
+          "text": "Make sure every part of the city, not only downtown, shares in Knoxville's growth."
+        },
+        {
+          "title": "Buy-in for safety & prosperity",
+          "text": "Build plans with neighborhoods, so they last beyond one administration."
+        },
+        {
+          "title": "County alignment",
+          "text": "Partner with Knox County on homelessness, mental health, schools and public safety."
+        },
+        {
+          "title": "Working with the State",
+          "text": "A productive relationship with Nashville that brings resources home."
+        },
+        {
+          "title": "Accountability & transparency",
+          "text": "Published goals, open budgets and regular reports on what City Hall delivered."
+        }
+      ]
+    },
+    {
+      "name": "Safety",
+      "summary": "Every neighborhood protected by a fully staffed, well-supported police and fire service.",
+      "home_points": [
+        "Recruit, train and keep KPD officers, with clear rules of engagement",
+        "Fully staff and equip the Knoxville Fire Department",
+        "Close coordination with UT Police around campus and downtown",
+        "Treat homelessness and mental health together, with the County"
+      ],
+      "platform_intro": "A safe city is the foundation for everything else. Jeff will back the people who keep us safe and hold the system to a high standard.",
+      "commitments": [
+        {
+          "title": "Police recruitment & reform",
+          "text": "Competitive pay, a faster hiring pipeline and modern training to bring KPD to full strength and keep good officers here."
+        },
+        {
+          "title": "Clear rules of engagement",
+          "text": "Written, public rules of engagement so officers know they are backed and residents know what to expect."
+        },
+        {
+          "title": "A ready fire department",
+          "text": "Staffing, stations and equipment for KFD that keep pace with a fast-growing city."
+        },
+        {
+          "title": "Coordination with UTPD",
+          "text": "Shared patrol plans and communication with UT Police across campus, Fort Sanders and downtown."
+        },
+        {
+          "title": "Homelessness & mental health",
+          "text": "Treat them as connected problems, working with Knox County on outreach, treatment and housing."
+        },
+        {
+          "title": "Proven appointees",
+          "text": "A police chief and fire chief chosen for results and leadership."
+        }
+      ]
+    },
+    {
+      "name": "Prosperity",
+      "summary": "An economic development strategy built on making Knoxville the easiest city in Tennessee to build in.",
+      "home_points": [
+        "No new sales or property tax increases",
+        "Faster, simpler permitting and fewer regulatory roadblocks",
+        "More homes and a real path to homeownership",
+        "Roll back reckless spending"
+      ],
+      "platform_intro": "An economic development strategy built on ease of doing business, so growth pays for itself instead of coming out of your pocket.",
+      "commitments": [
+        {
+          "title": "Hold the line on taxes",
+          "text": "No new sales or property tax increases. Spending discipline first."
+        },
+        {
+          "title": "Permitting that works",
+          "text": "Clear timelines, one point of contact and fewer regulatory roadblocks for builders and small businesses."
+        },
+        {
+          "title": "Residential growth",
+          "text": "Make it easier to build the homes Knoxville needs, at every price point."
+        },
+        {
+          "title": "Affordability & homeownership",
+          "text": "Keep taxes in check and widen the path to owning a home, the surest way families build wealth."
+        },
+        {
+          "title": "Roll back reckless spending",
+          "text": "A line-by-line review of the city budget and an end to discretionary \"wanna-do\" projects."
+        },
+        {
+          "title": "Jobs and opportunity",
+          "text": "A business-friendly city that attracts employers and helps local owners grow."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "briefs": [
+    {
+      "tag": "Safety · Brief 1",
+      "title": "Public Safety Staffing",
+      "problem": "Officer and firefighter staffing has not kept up with Knoxville's growth, stretching response times across neighborhoods.",
+      "plan": [
+        "Recruitment and retention package for KPD and KFD",
+        "Public rules of engagement",
+        "Joint operations agreement with UTPD"
+      ],
+      "first_100": [
+        "Appoint police and fire chiefs",
+        "Publish a staffing gap report",
+        "Meet with UTPD and the Sheriff's Office"
+      ]
+    },
+    {
+      "tag": "Safety · Brief 2",
+      "title": "Homelessness & Mental Health",
+      "problem": "City and County efforts run on separate tracks, and people fall through the gaps between them.",
+      "plan": [
+        "A joint City–County coordinator",
+        "Treatment-first outreach",
+        "Clear standards for public spaces"
+      ],
+      "first_100": [
+        "Joint working session with the County Mayor",
+        "Map every program and dollar spent"
+      ]
+    },
+    {
+      "tag": "Prosperity · Brief 3",
+      "title": "Ease of Doing Business",
+      "problem": "Permits take too long and rules are hard to navigate, raising costs for homes and small businesses.",
+      "plan": [
+        "Published permitting timelines",
+        "One point of contact per project",
+        "Review of residential zoning barriers"
+      ],
+      "first_100": [
+        "Permitting audit with builders",
+        "Launch a small-business advisory group"
+      ]
+    },
+    {
+      "tag": "Prosperity · Brief 4",
+      "title": "Taxes & Spending",
+      "problem": "Families face rising costs while City Hall asks for more revenue for discretionary projects.",
+      "plan": [
+        "No new sales or property tax increases",
+        "Line-by-line budget review",
+        "Spending tied to core services"
+      ],
+      "first_100": [
+        "Order a full budget review",
+        "Freeze new discretionary projects pending review"
+      ]
+    },
+    {
+      "tag": "Unity · Brief 5",
+      "title": "City–County–State Alignment",
+      "problem": "Schools, public safety and homelessness cross jurisdiction lines, but planning often doesn't.",
+      "plan": [
+        "Standing partnership with Knox County",
+        "Shared priorities on schools and safety",
+        "A working relationship with the State"
+      ],
+      "first_100": [
+        "Joint City–County priorities statement",
+        "Meet the Knox County legislative delegation"
+      ]
+    },
+    {
+      "tag": "Unity · Brief 6",
+      "title": "Open, Accountable City Hall",
+      "problem": "Residents can't easily see what the city promised, what it spent or what it delivered.",
+      "plan": [
+        "Public goals dashboard",
+        "Quarterly town halls in every district",
+        "Plain-language budget"
+      ],
+      "first_100": [
+        "Publish first-year goals",
+        "Hold the first district town hall"
+      ]
+    }
+  ]
+}

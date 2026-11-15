@@ -1,0 +1,85 @@
+{
+  "principles": [
+    {
+      "title": "Results first",
+      "text": "A record of delivering, not just credentials."
+    },
+    {
+      "title": "Knoxville roots",
+      "text": "People who know this city and its neighborhoods."
+    },
+    {
+      "title": "Accountable",
+      "text": "Public goals for every department head."
+    },
+    {
+      "title": "Collaborative",
+      "text": "Ready to work with the County and the State."
+    }
+  ],
+  "roles": [
+    {
+      "title": "Chief of Police",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Rebuild staffing, enforce clear rules of engagement and coordinate with UTPD and the Sheriff."
+    },
+    {
+      "title": "Fire Chief",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Keep KFD staffed, equipped and ready as the city grows."
+    },
+    {
+      "title": "Chief Operating Officer",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Run day-to-day city operations and lead the line-by-line budget review."
+    },
+    {
+      "title": "Finance Director",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Hold the line on taxes and publish a plain-language budget."
+    },
+    {
+      "title": "Economic Development Director",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Make Knoxville the easiest city in Tennessee to build and grow a business in."
+    },
+    {
+      "title": "Permitting & Housing Lead",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Speed up permits and unlock residential growth and homeownership."
+    },
+    {
+      "title": "Homelessness & Mental Health Coordinator",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "A joint City–County role focused on treatment and outcomes."
+    },
+    {
+      "title": "Director of Neighborhoods & Civic Engagement",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Lead the Neighbor Challenge, town halls and neighborhood pride programs."
+    },
+    {
+      "title": "County & State Liaison",
+      "name": "",
+      "photo": "",
+      "status": "To be announced",
+      "description": "Keep the City aligned with Knox County and the State on schools, safety and funding."
+    }
+  ]
+}

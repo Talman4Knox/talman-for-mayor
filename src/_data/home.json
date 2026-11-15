@@ -1,0 +1,59 @@
+{
+  "sections": [
+    {
+      "type": "hero",
+      "logo": "/assets/sign-top.svg",
+      "photo": "/assets/jeff.jpg",
+      "photo_alt": "Jeff Talman in a navy suit and orange tie, smiling",
+      "show_slogan": true,
+      "lede": "Knoxville is growing, and there is no stop button. Jeff Talman will steer that growth with safe streets, a city that is easy to do business in, and neighbors who trust each other again.",
+      "primary_label": "Join the campaign",
+      "primary_link": "/support/#volunteer",
+      "secondary_label": "Read the platform",
+      "secondary_link": "/platform/"
+    },
+    {
+      "type": "quotes",
+      "eyebrow": "In Jeff's words",
+      "heading": "Straight talk for Knoxville",
+      "quotes": [
+        {
+          "text": "A city that can't keep its neighborhoods safe can't keep its promises. Safety comes first, and it comes for every block.",
+          "by": "Jeff Talman"
+        },
+        {
+          "text": "Your money is not the city's wish list. Before we ask families for one more dollar, City Hall should account for every one it already has.",
+          "by": "Jeff Talman"
+        },
+        {
+          "text": "Shake a hand. Talk to a stranger. Pick up a piece of trash. That's how a city starts trusting itself again.",
+          "by": "Jeff Talman"
+        }
+      ]
+    },
+    {
+      "type": "pillars",
+      "eyebrow": "The plan",
+      "heading": "Three promises to Knoxville"
+    },
+    {
+      "type": "challenge",
+      "eyebrow": "Take the Neighbor Challenge",
+      "heading": "Unity starts with you",
+      "body": "This campaign is about more than votes. Jeff is challenging every Knoxvillian to do three small things this week, and then tell him about it. Show us how you filled someone's bucket.",
+      "button_label": "Share your story",
+      "button_link": "/support/#story",
+      "steps": [
+        "Shake a hand",
+        "Talk to a stranger",
+        "Pick up a piece of trash",
+        "Tell Jeff about it"
+      ]
+    },
+    {
+      "type": "social",
+      "eyebrow": "Follow the campaign",
+      "heading": "Join the conversation"
+    }
+  ]
+}

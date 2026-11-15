@@ -1,0 +1,28 @@
+---
+layout: base.njk
+title: News
+permalink: /news/
+pageKey: news
+---
+<section><div class="wrap side-grid">
+  <div class="feed">
+  {%- for n in collections.news | reverse %}
+    <article class="post">
+      <div class="meta"><span class="chip{% if n.data.type == 'Announcement' or n.data.type == 'Event' %} orange{% endif %}">{{ n.data.type }}</span><span>{{ n.date | shortDate }}</span></div>
+      <div>
+        <h3>{% if n.data.link %}<a href="{{ n.data.link }}" rel="noopener">{{ n.data.title }}</a>{% else %}{{ n.data.title }}{% endif %}</h3>
+        <p>{{ n.data.summary }}</p>
+        {% if n.content | striptags | trim %}<div class="prose" style="font-size:17px;margin-top:10px">{{ n.content | safe }}</div>{% endif %}
+      </div>
+    </article>
+  {%- endfor %}
+  </div>
+  <aside class="aside-box">
+    <h3>Press contact</h3>
+    <p class="note">Media inquiries, interview requests and event coverage.</p>
+    <p><b>Campaign Communications</b><br>{{ site.press_email }}</p>
+    <h3 style="margin-top:8px">Upcoming events</h3>
+    <p class="note">Town halls and neighborhood visits will be posted here and on social media.</p>
+    {% set light = false %}{% set compact = true %}{% include "social.njk" %}
+  </aside>
+</div></section>

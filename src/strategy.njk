@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Strategy & Policy
+permalink: /strategy/
+pageKey: strategy
+---
+<section><div class="wrap policy">
+{%- for b in policy.briefs %}
+  <article class="brief">
+    <div class="brief-side"><span class="tag">{{ b.tag }}</span><h3>{{ b.title }}</h3></div>
+    <div class="brief-body">
+      <div><h4>The problem</h4><p>{{ b.problem }}</p></div>
+      <div><h4>The plan</h4><ul>{% for x in b.plan %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      <div><h4>First 100 days</h4><ul>{% for x in b.first_100 %}<li>{{ x }}</li>{% endfor %}</ul></div>
+    </div>
+  </article>
+{%- endfor %}
+</div></section>

@@ -1,0 +1,35 @@
+---
+layout: base.njk
+title: Blog
+permalink: /blog/
+pageKey: blog
+---
+<section><div class="wrap side-grid">
+  <div class="feed">
+  {%- for post in collections.posts | reverse %}
+    <article class="post">
+      <div class="meta"><span class="chip{% if post.data.category != 'Safety' %} orange{% endif %}">{{ post.data.category }}</span><span>{{ post.date | shortDate }}</span></div>
+      <div>
+        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+        {% if post.data.image %}<img class="post-thumb" src="{{ post.data.image }}" alt="">{% endif %}
+        <p>{{ post.data.summary }}</p>
+        <p><a href="{{ post.url }}" style="font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px">Read more →</a></p>
+      </div>
+    </article>
+  {%- else %}
+    <p>New posts coming soon.</p>
+  {%- endfor %}
+  </div>
+  <aside class="aside-box">
+    <h3>Get new posts</h3>
+    <p class="note">Sign up and Jeff's posts land in your inbox.</p>
+    <form name="newsletter" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+      <input type="hidden" name="form-name" value="newsletter">
+      <p class="hidden-field"><label>Leave this empty <input name="company"></label></p>
+      <label for="blog-email">Email<input id="blog-email" name="email" type="email" required placeholder="you@example.com"></label>
+      <button class="btn btn-red" type="submit">Subscribe</button>
+    </form>
+    <h3 style="margin-top:8px">Listen to the podcast</h3>
+    <p class="note">Conversations with Knoxville neighbors, business owners and guests. Episodes coming soon.</p>
+  </aside>
+</div></section>

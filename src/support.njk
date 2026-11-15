@@ -1,0 +1,55 @@
+---
+layout: base.njk
+title: Support
+permalink: /support/
+pageKey: support
+---
+<section><div class="wrap">
+  <div class="support-grid">
+    <div class="card" id="volunteer">
+      <h3>{{ support.volunteer_heading }}</h3>
+      <form name="volunteer" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+        <input type="hidden" name="form-name" value="volunteer">
+        <p class="hidden-field"><label>Leave this empty <input name="company"></label></p>
+        <div class="row2">
+          <label for="v-first">First name<input id="v-first" name="first_name" required autocomplete="given-name"></label>
+          <label for="v-last">Last name<input id="v-last" name="last_name" required autocomplete="family-name"></label>
+        </div>
+        <div class="row2">
+          <label for="v-email">Email<input id="v-email" name="email" type="email" required autocomplete="email"></label>
+          <label for="v-phone">Phone<input id="v-phone" name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label for="v-address">Street address (for yard sign delivery)<input id="v-address" name="address" autocomplete="street-address"></label>
+        <label for="v-zip">ZIP code<input id="v-zip" name="zip" inputmode="numeric" maxlength="5" placeholder="379__"></label>
+        <fieldset><legend>I can help with</legend>
+          <div class="checks">
+          {%- for o in support.volunteer_options %}
+            <label for="h-{{ loop.index }}"><input type="checkbox" id="h-{{ loop.index }}" name="help" value="{{ o }}"> {{ o }}</label>
+          {%- endfor %}
+          </div>
+        </fieldset>
+        <label for="v-story" id="story">Your Neighbor Challenge story (optional)<textarea id="v-story" name="story" rows="3" placeholder="Who did you meet? What did you do?"></textarea></label>
+        <button class="btn btn-red" type="submit">Sign me up</button>
+      </form>
+    </div>
+    <div class="card" id="donate">
+      <h3>{{ support.donate_heading }}</h3>
+      <p>{{ support.donate_text }}</p>
+      <div class="amounts">
+        {%- for a in support.donate_amounts %}<a href="{{ site.donate_url }}" rel="noopener">{{ a }}</a>{% endfor %}
+      </div>
+      <a class="btn btn-navy" href="{{ site.donate_url }}" rel="noopener">Donate securely</a>
+      <p class="note">{{ support.donate_note }}</p>
+    </div>
+  </div>
+  <div class="ways">
+  {%- for c in support.cards %}
+    <div class="card">
+      {% if c.image %}<img class="button-art" src="{{ c.image }}" alt="">{% endif %}
+      <h3>{{ c.title }}</h3>
+      <div>{{ c.text | md | safe }}</div>
+      {% if loop.index == 2 %}{% set light = false %}{% set compact = true %}{% include "social.njk" %}{% endif %}
+    </div>
+  {%- endfor %}
+  </div>
+</div></section>

@@ -1,0 +1,40 @@
+{
+  "volunteer_heading": "Volunteer",
+  "volunteer_options": [
+    "Knocking doors",
+    "Phone banking",
+    "Yard sign",
+    "Events",
+    "Social media",
+    "Host a meet-and-greet"
+  ],
+  "volunteer_thanks": "Thank you! The campaign will be in touch soon.",
+  "donate_heading": "Donate",
+  "donate_text": "Every dollar goes toward reaching Knoxville voters, door to door and online.",
+  "donate_amounts": [
+    "$25",
+    "$50",
+    "$100",
+    "$250",
+    "$500",
+    "$1,000"
+  ],
+  "donate_note": "Contributions are subject to Tennessee campaign finance limits and are not tax-deductible.",
+  "cards": [
+    {
+      "title": "Yard signs & buttons",
+      "text": "Show your support on your street. Check \"Yard sign\" on the volunteer form and we'll deliver a sign or buttons.",
+      "image": "/assets/button-round.svg"
+    },
+    {
+      "title": "Spread the word",
+      "text": "Follow, share and repost. Every share reaches a neighbor we haven't met yet.",
+      "image": ""
+    },
+    {
+      "title": "Register to vote",
+      "text": "Make sure you're registered for the 2027 city election at [GoVoteTN.com](https://www.govotetn.com) and [KnoxVotes.org](https://www.knoxvotes.org).",
+      "image": ""
+    }
+  ]
+}
