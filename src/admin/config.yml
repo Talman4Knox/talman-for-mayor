@@ -4,8 +4,8 @@ backend:
   name: git-gateway
   branch: main
 
-site_url: https://talmanformayor.com
-display_url: https://talmanformayor.com
+site_url: https://talmanforknoxville.com
+display_url: https://talmanforknoxville.com
 logo_url: /assets/button-round.svg
 
 media_folder: src/assets/uploads
