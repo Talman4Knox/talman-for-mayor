@@ -1,248 +1,702 @@
-# Site editor settings for the Talman for Mayor website.
-# Editors sign in at https://YOUR-SITE/admin/ with the email the campaign invited.
+# Site editor settings for Talman for Knoxville.
+# Editors sign in at https://talmanforknoxville.com/admin/
 backend:
   name: git-gateway
   branch: main
-
 site_url: https://talmanforknoxville.com
 display_url: https://talmanforknoxville.com
-logo_url: /assets/button-round.svg
-
+logo_url: /assets/favicon.svg
 media_folder: src/assets/uploads
 public_folder: /assets/uploads
-
 collections:
-  # ---------------- BLOG ----------------
-  - name: blog
-    label: Blog posts
-    label_singular: Blog post
-    description: Jeff's posts. Newest posts appear first on the Blog page.
-    folder: src/blog
-    create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    sortable_fields: [date, title, category]
-    summary: "{{title}} ({{category}}, {{year}}-{{month}}-{{day}})"
+- name: blog
+  label: Blog posts
+  label_singular: Blog post
+  description: Jeff's posts. Newest posts appear first on the Blog page.
+  folder: src/blog
+  create: true
+  slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+  sortable_fields:
+  - date
+  - title
+  - category
+  summary: '{{title}} ({{category}}, {{year}}-{{month}}-{{day}})'
+  fields:
+  - label: Title
+    name: title
+    widget: string
+  - label: Publish date
+    name: date
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: MMM D, YYYY
+    time_format: false
+  - label: Topic
+    name: category
+    widget: select
+    options:
+    - Unity
+    - Safety
+    - Prosperity
+    - Campaign
+    default: Campaign
+  - label: Short summary (shown on the Blog page)
+    name: summary
+    widget: text
+  - label: Feature image (optional)
+    name: image
+    widget: image
+    required: false
+  - label: Post
+    name: body
+    widget: markdown
+- name: news
+  label: News & events
+  label_singular: News item
+  description: Announcements, events, endorsements and press coverage. Newest first.
+  folder: src/news
+  create: true
+  slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+  summary: '{{title}} ({{type}})'
+  fields:
+  - label: Headline
+    name: title
+    widget: string
+  - label: Date
+    name: date
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: MMM D, YYYY
+    time_format: false
+  - label: Type
+    name: type
+    widget: select
+    options:
+    - Announcement
+    - Event
+    - Policy
+    - Endorsement
+    - Press
+  - label: Summary
+    name: summary
+    widget: text
+  - label: Link to article (optional, e.g. a news story)
+    name: link
+    widget: string
+    required: false
+  - label: More details (optional)
+    name: body
+    widget: markdown
+    required: false
+- name: pages
+  label: Pages & settings
+  editor:
+    preview: false
+  files:
+  - label: Site settings (office, tagline, phone, social links, donate link, footer)
+    name: site
+    file: src/_data/site.json
     fields:
-      - { label: "Title", name: title, widget: string }
-      - { label: "Publish date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "MMM D, YYYY", time_format: false }
-      - { label: "Topic", name: category, widget: select, options: [Unity, Safety, Prosperity, Campaign], default: Campaign }
-      - { label: "Short summary (shown on the Blog page)", name: summary, widget: text }
-      - { label: "Feature image (optional)", name: image, widget: image, required: false }
-      - { label: "Post", name: body, widget: markdown }
-
-  # ---------------- NEWS ----------------
-  - name: news
-    label: News & events
-    label_singular: News item
-    description: Announcements, events, endorsements and press coverage. Newest first.
-    folder: src/news
-    create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{title}} ({{type}})"
+    - label: Site name
+      name: title
+      widget: string
+    - label: Office line under the name (e.g. Knoxville Mayor)
+      name: office
+      widget: string
+    - label: Line above the logo
+      name: kicker
+      widget: string
+    - label: Short description for Google and link previews
+      name: description
+      widget: text
+    - label: Campaign phone number
+      name: phone
+      widget: string
+      required: false
+    - label: Three-word tagline
+      name: tagline
+      widget: list
+      hint: Shown in the black bar, in this order
+    - label: Show the draft notice at the top?
+      name: show_draft_banner
+      widget: boolean
+    - label: Draft notice text
+      name: draft_banner
+      widget: string
+    - label: Donation page link (WinRed, Anedot, ActBlue, etc.)
+      name: donate_url
+      widget: string
+    - label: General email
+      name: info_email
+      widget: string
+    - label: Press email
+      name: press_email
+      widget: string
+    - label: Paid-for disclaimer
+      name: paid_for
+      widget: string
+    - label: Footer line
+      name: footer_line
+      widget: string
+    - label: Social media links
+      name: social
+      widget: list
+      summary: '{{fields.network}}'
+      fields:
+      - label: Network
+        name: network
+        widget: select
+        options:
+        - Facebook
+        - Instagram
+        - X
+        - YouTube
+        - TikTok
+        - LinkedIn
+      - label: Link
+        name: url
+        widget: string
+  - label: Home page
+    name: home
+    file: src/_data/home.json
     fields:
-      - { label: "Headline", name: title, widget: string }
-      - { label: "Date", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "MMM D, YYYY", time_format: false }
-      - { label: "Type", name: type, widget: select, options: [Announcement, Event, Policy, Endorsement, Press] }
-      - { label: "Summary", name: summary, widget: text }
-      - { label: "Link to article (optional, e.g. a news story)", name: link, widget: string, required: false }
-      - { label: "More details (optional)", name: body, widget: markdown, required: false }
-
-  # ---------------- PAGES ----------------
-  - name: pages
-    label: Pages & settings
-    editor: { preview: false }
-    files:
-      - label: Site settings (slogan, social links, donate link, footer)
-        name: site
-        file: src/_data/site.json
+    - label: Sections (drag to reorder, add or remove)
+      name: sections
+      widget: list
+      types:
+      - label: Hero (headline, photo, buttons)
+        name: hero
+        widget: object
+        summary: Hero
         fields:
-          - { label: "Site name", name: title, widget: string }
-          - { label: "Line above the logo", name: kicker, widget: string }
-          - { label: "Three-word tagline", name: tagline, widget: list, hint: "Shown in the black bar, in this order" }
-          - { label: "Slogan", name: slogan, widget: string }
-          - { label: "Show the draft notice at the top?", name: show_draft_banner, widget: boolean }
-          - { label: "Draft notice text", name: draft_banner, widget: string }
-          - { label: "Donation page link (WinRed, Anedot, ActBlue, etc.)", name: donate_url, widget: string }
-          - { label: "General email", name: info_email, widget: string }
-          - { label: "Press email", name: press_email, widget: string }
-          - { label: "Paid-for disclaimer", name: paid_for, widget: string }
-          - { label: "Footer line", name: footer_line, widget: string }
-          - label: Social media links
-            name: social
-            widget: list
-            summary: "{{fields.network}}"
-            fields:
-              - { label: "Network", name: network, widget: select, options: [Facebook, Instagram, X, YouTube, TikTok, LinkedIn] }
-              - { label: "Link", name: url, widget: string }
-
-      - label: Home page
-        name: home
-        file: src/_data/home.json
+        - label: Small label above headline
+          name: eyebrow
+          widget: string
+          required: false
+        - label: Headline lines (one per line)
+          name: headline
+          widget: list
+        - label: Intro paragraph
+          name: lede
+          widget: text
+        - label: Jeff's photo (cut-out on transparent background works best)
+          name: photo
+          widget: image
+        - label: Photo description (for screen readers)
+          name: photo_alt
+          widget: string
+        - label: Orange button text
+          name: primary_label
+          widget: string
+        - label: Orange button link
+          name: primary_link
+          widget: string
+        - label: Show 'Call or text' button (uses phone in Site settings)?
+          name: show_phone_button
+          widget: boolean
+          default: true
+        - label: Outline button text (used if phone button is off)
+          name: secondary_label
+          widget: string
+          required: false
+        - label: Outline button link
+          name: secondary_link
+          widget: string
+          required: false
+        - label: Show the orange Unity • Safety • Prosperity bar?
+          name: show_tagline_bar
+          widget: boolean
+          default: true
+      - label: Straight talk (quotes)
+        name: quotes
+        widget: object
+        summary: 'Quotes: {{fields.heading}}'
         fields:
-          - label: Sections (drag to reorder, add or remove)
-            name: sections
-            widget: list
-            types:
-              - label: Hero (logo, photo, buttons)
-                name: hero
-                widget: object
-                summary: "Hero"
-                fields:
-                  - { label: "Logo art", name: logo, widget: image, required: false }
-                  - { label: "Jeff's photo", name: photo, widget: image }
-                  - { label: "Photo description (for screen readers)", name: photo_alt, widget: string }
-                  - { label: "Show slogan?", name: show_slogan, widget: boolean, default: true }
-                  - { label: "Intro paragraph", name: lede, widget: text }
-                  - { label: "Orange button text", name: primary_label, widget: string }
-                  - { label: "Orange button link", name: primary_link, widget: string }
-                  - { label: "Outline button text", name: secondary_label, widget: string }
-                  - { label: "Outline button link", name: secondary_link, widget: string }
-              - label: Quotes
-                name: quotes
-                widget: object
-                summary: "Quotes: {{fields.heading}}"
-                fields:
-                  - { label: "Small label", name: eyebrow, widget: string }
-                  - { label: "Heading", name: heading, widget: string }
-                  - label: Quotes
-                    name: quotes
-                    widget: list
-                    summary: "{{fields.text}}"
-                    fields:
-                      - { label: "Quote", name: text, widget: text }
-                      - { label: "Said by", name: by, widget: string, default: Jeff Talman }
-              - label: Three pillars (edit the text under "Pillars")
-                name: pillars
-                widget: object
-                summary: "Pillars: {{fields.heading}}"
-                fields:
-                  - { label: "Small label", name: eyebrow, widget: string }
-                  - { label: "Heading", name: heading, widget: string }
-              - label: Neighbor Challenge
-                name: challenge
-                widget: object
-                summary: "Challenge: {{fields.heading}}"
-                fields:
-                  - { label: "Small label", name: eyebrow, widget: string }
-                  - { label: "Heading", name: heading, widget: string }
-                  - { label: "Paragraph", name: body, widget: text }
-                  - { label: "Button text", name: button_label, widget: string }
-                  - { label: "Button link", name: button_link, widget: string }
-                  - { label: "Steps", name: steps, widget: list }
-              - label: Social media links
-                name: social
-                widget: object
-                summary: "Social: {{fields.heading}}"
-                fields:
-                  - { label: "Small label", name: eyebrow, widget: string }
-                  - { label: "Heading", name: heading, widget: string }
-              - label: Text + image
-                name: text_image
-                widget: object
-                summary: "Text + image: {{fields.heading}}"
-                fields:
-                  - { label: "Small label (optional)", name: eyebrow, widget: string, required: false }
-                  - { label: "Heading", name: heading, widget: string }
-                  - { label: "Text", name: body, widget: markdown }
-                  - { label: "Image (optional)", name: image, widget: image, required: false }
-                  - { label: "Image description", name: image_alt, widget: string, required: false }
-                  - { label: "Image side", name: image_side, widget: select, options: [right, left], default: right }
-                  - { label: "Button text (optional)", name: button_label, widget: string, required: false }
-                  - { label: "Button link", name: button_link, widget: string, required: false }
-              - label: Orange call-to-action banner
-                name: banner
-                widget: object
-                summary: "Banner: {{fields.heading}}"
-                fields:
-                  - { label: "Heading", name: heading, widget: string }
-                  - { label: "Button text (optional)", name: button_label, widget: string, required: false }
-                  - { label: "Button link", name: button_link, widget: string, required: false }
-
-      - label: Pillars (Unity, Safety, Prosperity)
+        - label: Small label
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Quotes
+          name: quotes
+          widget: list
+          summary: '{{fields.text}}'
+          fields:
+          - label: Quote
+            name: text
+            widget: text
+          - label: Said by
+            name: by
+            widget: string
+            default: Jeff Talman
+      - label: Three pillars (edit the pillar text under "Pillars")
         name: pillars
-        file: src/_data/pillars.json
+        widget: object
+        summary: 'Pillars: {{fields.heading}}'
         fields:
-          - label: Pillars (drag to reorder; order shows on Home and Platform)
-            name: pillars
-            widget: list
-            summary: "{{fields.name}}"
-            fields:
-              - { label: "Name", name: name, widget: string }
-              - { label: "Summary (home page card)", name: summary, widget: text }
-              - { label: "Key points (home page card)", name: home_points, widget: list }
-              - { label: "Intro (Platform page)", name: platform_intro, widget: text }
-              - label: Commitments (Platform page)
-                name: commitments
-                widget: list
-                summary: "{{fields.title}}"
-                fields:
-                  - { label: "Title", name: title, widget: string }
-                  - { label: "Text", name: text, widget: text }
-
-      - label: Strategy & Policy briefs
-        name: policy
-        file: src/_data/policy.json
+        - label: Small label
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Intro
+          name: intro
+          widget: text
+          required: false
+      - label: Neighbor Challenge
+        name: challenge
+        widget: object
+        summary: 'Challenge: {{fields.heading}}'
         fields:
-          - label: Briefs
-            name: briefs
-            widget: list
-            summary: "{{fields.title}}"
-            fields:
-              - { label: "Label (e.g. \"Safety · Brief 1\")", name: tag, widget: string }
-              - { label: "Title", name: title, widget: string }
-              - { label: "The problem", name: problem, widget: text }
-              - { label: "The plan", name: plan, widget: list }
-              - { label: "First 100 days", name: first_100, widget: list }
-
-      - label: Appointees
-        name: appointees
-        file: src/_data/appointees.json
+        - label: Small label
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Paragraph
+          name: body
+          widget: text
+        - label: Button text
+          name: button_label
+          widget: string
+        - label: Button link
+          name: button_link
+          widget: string
+        - label: Steps
+          name: steps
+          widget: list
+      - label: Strategy & Policy tiles
+        name: strategy
+        widget: object
+        summary: 'Strategy: {{fields.heading}}'
         fields:
-          - label: What Jeff looks for
-            name: principles
-            widget: list
-            summary: "{{fields.title}}"
-            fields:
-              - { label: "Title", name: title, widget: string }
-              - { label: "Text", name: text, widget: text }
-          - label: Positions
-            name: roles
-            widget: list
-            summary: "{{fields.title}}: {{fields.name}}"
-            fields:
-              - { label: "Position", name: title, widget: string }
-              - { label: "Person's name (leave blank until announced)", name: name, widget: string, required: false }
-              - { label: "Photo (optional)", name: photo, widget: image, required: false }
-              - { label: "Status text when no name", name: status, widget: string, default: To be announced }
-              - { label: "Description", name: description, widget: text }
-
-      - label: Page headings (Platform, Blog, News, etc.)
-        name: pagehead
-        file: src/_data/pages.json
+        - label: Small label
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Link text
+          name: link_label
+          widget: string
+          required: false
+        - label: Link
+          name: link
+          widget: string
+          required: false
+        - label: Tiles
+          name: items
+          widget: list
+          summary: '{{fields.title}}'
+          fields:
+          - label: Title
+            name: title
+            widget: string
+          - label: Text
+            name: text
+            widget: text
+      - label: Why I'm running (teaser)
+        name: why
+        widget: object
+        summary: 'Why: {{fields.heading}}'
         fields:
-          - { label: "Platform", name: platform, widget: object, fields: [ { label: "Small label", name: eyebrow, widget: string }, { label: "Title", name: title, widget: string }, { label: "Intro", name: intro, widget: text } ] }
-          - { label: "Strategy & Policy", name: strategy, widget: object, fields: [ { label: "Small label", name: eyebrow, widget: string }, { label: "Title", name: title, widget: string }, { label: "Intro", name: intro, widget: text } ] }
-          - { label: "Blog", name: blog, widget: object, fields: [ { label: "Small label", name: eyebrow, widget: string }, { label: "Title", name: title, widget: string }, { label: "Intro", name: intro, widget: text } ] }
-          - { label: "News", name: news, widget: object, fields: [ { label: "Small label", name: eyebrow, widget: string }, { label: "Title", name: title, widget: string }, { label: "Intro", name: intro, widget: text } ] }
-          - { label: "Appointees", name: appointees, widget: object, fields: [ { label: "Small label", name: eyebrow, widget: string }, { label: "Title", name: title, widget: string }, { label: "Intro", name: intro, widget: text } ] }
-          - { label: "Support", name: support, widget: object, fields: [ { label: "Small label", name: eyebrow, widget: string }, { label: "Title", name: title, widget: string }, { label: "Intro", name: intro, widget: text } ] }
-
-      - label: Support page (volunteer & donate)
-        name: support
-        file: src/_data/support.json
+        - label: Small label
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Paragraph
+          name: body
+          widget: text
+        - label: Pull quote
+          name: quote
+          widget: text
+          required: false
+        - label: Photo (optional)
+          name: photo
+          widget: image
+          required: false
+        - label: Photo description
+          name: photo_alt
+          widget: string
+          required: false
+        - label: Link text
+          name: link_label
+          widget: string
+          required: false
+        - label: Link
+          name: link
+          widget: string
+          required: false
+      - label: Join the conversation (social links)
+        name: social
+        widget: object
+        summary: 'Social: {{fields.heading}}'
         fields:
-          - { label: "Volunteer heading", name: volunteer_heading, widget: string }
-          - { label: "Volunteer checkboxes", name: volunteer_options, widget: list }
-          - { label: "Thank-you message after signing up", name: volunteer_thanks, widget: string }
-          - { label: "Donate heading", name: donate_heading, widget: string }
-          - { label: "Donate text", name: donate_text, widget: text }
-          - { label: "Donation amounts", name: donate_amounts, widget: list }
-          - { label: "Donation fine print", name: donate_note, widget: text }
-          - label: Cards at the bottom
-            name: cards
-            widget: list
-            summary: "{{fields.title}}"
-            fields:
-              - { label: "Title", name: title, widget: string }
-              - { label: "Text", name: text, widget: markdown }
-              - { label: "Image (optional)", name: image, widget: image, required: false }
+        - label: Small label
+          name: eyebrow
+          widget: string
+        - label: Heading
+          name: heading
+          widget: string
+      - label: Stand with Jeff (sign-up form)
+        name: stand
+        widget: object
+        summary: 'Form: {{fields.heading}}'
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Paragraph
+          name: body
+          widget: text
+        - label: Checkboxes
+          name: options
+          widget: list
+        - label: Button text
+          name: button_label
+          widget: string
+          default: I'm in
+      - label: Text + image
+        name: text_image
+        widget: object
+        summary: 'Text + image: {{fields.heading}}'
+        fields:
+        - label: Small label (optional)
+          name: eyebrow
+          widget: string
+          required: false
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Text
+          name: body
+          widget: markdown
+        - label: Image (optional)
+          name: image
+          widget: image
+          required: false
+        - label: Image description
+          name: image_alt
+          widget: string
+          required: false
+        - label: Image side
+          name: image_side
+          widget: select
+          options:
+          - left
+          - right
+          default: left
+        - label: Button text (optional)
+          name: button_label
+          widget: string
+          required: false
+        - label: Button link
+          name: button_link
+          widget: string
+          required: false
+      - label: Orange call-to-action banner
+        name: banner
+        widget: object
+        summary: 'Banner: {{fields.heading}}'
+        fields:
+        - label: Heading
+          name: heading
+          widget: string
+        - label: Button text (optional)
+          name: button_label
+          widget: string
+          required: false
+        - label: Button link
+          name: button_link
+          widget: string
+          required: false
+  - label: About Jeff page (Why I'm running)
+    name: about
+    file: src/_data/about.json
+    fields:
+    - label: Small label
+      name: eyebrow
+      widget: string
+    - label: Headline lines
+      name: headline
+      widget: list
+    - label: Intro
+      name: intro
+      widget: text
+    - label: Photo
+      name: photo
+      widget: image
+    - label: '''Why'' small label'
+      name: why_eyebrow
+      widget: string
+    - label: '''Why'' heading'
+      name: why_heading
+      widget: string
+    - label: Why I'm running letter
+      name: letter
+      widget: markdown
+    - label: Signature
+      name: signature
+      widget: string
+      required: false
+    - label: Quote (orange band)
+      name: quote
+      widget: text
+      required: false
+    - label: Bio small label
+      name: bio_eyebrow
+      widget: string
+    - label: Bio heading
+      name: bio_heading
+      widget: string
+    - label: Bio photo (optional)
+      name: bio_photo
+      widget: image
+      required: false
+    - label: Bio photo description
+      name: bio_photo_alt
+      widget: string
+      required: false
+    - label: Bio facts
+      name: facts
+      widget: list
+      summary: '{{fields.label}}'
+      fields:
+      - label: Label
+        name: label
+        widget: string
+      - label: Text
+        name: text
+        widget: text
+    - label: Closing call to action
+      name: cta_heading
+      widget: string
+  - label: Pillars (Unity, Safety, Prosperity)
+    name: pillars
+    file: src/_data/pillars.json
+    fields:
+    - label: Pillars (drag to reorder; order shows on Home and Platform)
+      name: pillars
+      widget: list
+      summary: '{{fields.name}}'
+      fields:
+      - label: Name
+        name: name
+        widget: string
+      - label: One-line promise (e.g. "From surviving to thriving.")
+        name: headline
+        widget: string
+      - label: Summary (home page card)
+        name: summary
+        widget: text
+      - label: Key points (home page card)
+        name: home_points
+        widget: list
+      - label: Intro (Platform page)
+        name: platform_intro
+        widget: text
+      - label: Commitments (Platform page)
+        name: commitments
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+        - label: Title
+          name: title
+          widget: string
+        - label: Text
+          name: text
+          widget: text
+  - label: Strategy & Policy briefs
+    name: policy
+    file: src/_data/policy.json
+    fields:
+    - label: Briefs
+      name: briefs
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Label (e.g. "Safety · Brief 1")
+        name: tag
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: The problem
+        name: problem
+        widget: text
+      - label: The plan
+        name: plan
+        widget: list
+      - label: First 100 days
+        name: first_100
+        widget: list
+  - label: Appointees
+    name: appointees
+    file: src/_data/appointees.json
+    fields:
+    - label: What Jeff looks for
+      name: principles
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Text
+        name: text
+        widget: text
+    - label: Positions
+      name: roles
+      widget: list
+      summary: '{{fields.title}}: {{fields.name}}'
+      fields:
+      - label: Position
+        name: title
+        widget: string
+      - label: Person's name (leave blank until announced)
+        name: name
+        widget: string
+        required: false
+      - label: Photo (optional)
+        name: photo
+        widget: image
+        required: false
+      - label: Status text when no name
+        name: status
+        widget: string
+        default: To be announced
+      - label: Description
+        name: description
+        widget: text
+  - label: Page headings (Platform, Blog, News, etc.)
+    name: pagehead
+    file: src/_data/pages.json
+    fields:
+    - label: Platform
+      name: platform
+      widget: object
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+    - label: Strategy & Policy
+      name: strategy
+      widget: object
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+    - label: Blog
+      name: blog
+      widget: object
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+    - label: News
+      name: news
+      widget: object
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+    - label: Appointees
+      name: appointees
+      widget: object
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+    - label: Support
+      name: support
+      widget: object
+      fields:
+      - label: Small label
+        name: eyebrow
+        widget: string
+      - label: Title
+        name: title
+        widget: string
+      - label: Intro
+        name: intro
+        widget: text
+  - label: Support page (volunteer & donate)
+    name: support
+    file: src/_data/support.json
+    fields:
+    - label: Volunteer heading
+      name: volunteer_heading
+      widget: string
+    - label: Volunteer checkboxes
+      name: volunteer_options
+      widget: list
+    - label: Thank-you message after signing up
+      name: volunteer_thanks
+      widget: string
+    - label: Donate heading
+      name: donate_heading
+      widget: string
+    - label: Donate text
+      name: donate_text
+      widget: text
+    - label: Donation amounts
+      name: donate_amounts
+      widget: list
+    - label: Donation fine print
+      name: donate_note
+      widget: text
+    - label: Cards at the bottom
+      name: cards
+      widget: list
+      summary: '{{fields.title}}'
+      fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Text
+        name: text
+        widget: markdown
+      - label: Image (optional)
+        name: image
+        widget: image
+        required: false
+      - label: Show social media buttons?
+        name: show_social
+        widget: boolean
+        default: false
+        required: false

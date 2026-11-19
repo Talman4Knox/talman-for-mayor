@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ description or (site.tagline | join(' • ')) + '. ' + site.slogan }}">
-<link rel="icon" href="/assets/button-round.svg" type="image/svg+xml">
+<meta name="description" content="{{ description or site.description or "Jeff Talman for Knoxville Mayor: Unity, Safety, Prosperity." }}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <script>
   // Sends people who click an editor invite or password-reset email to the editor.
@@ -19,37 +19,48 @@
 {% if site.show_draft_banner %}<div class="draft" role="note">{{ site.draft_banner }}</div>{% endif %}
 <header class="mast">
   <div class="wrap mast-row">
-    <a class="logo" href="/" aria-label="{{ site.title }}, home"><img class="mark" src="/assets/button-round.svg" alt="" width="46" height="46"><img class="wm" src="/assets/wordmark-white.svg" alt="Jeff Talman Mayor" width="106" height="40"></a>
-    <div class="mast-cta">
-      <a class="btn btn-ghost btn-sm" href="/support/#volunteer">Volunteer</a>
-      <a class="btn btn-red btn-sm" href="/support/#donate">Donate</a>
-    </div>
+    <a class="brand" href="/" aria-label="{{ site.title }}, home">
+      <span class="brand-name">JEFF TALMAN</span>
+      <span class="brand-line"><span class="sky">{% include "skyline.njk" %}</span><span>{{ (site.office or "Knoxville Mayor") | upper }}</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        {%- set nav = [["/about/","About Jeff"],["/platform/","Platform"],["/strategy/","Strategy & Policy"],["/blog/","Blog"],["/news/","News"],["/appointees/","Appointees"],["/support/","Support"]] %}
+        {%- for item in nav %}
+        <li><a href="{{ item[0] }}"{% if page.url == item[0] or (item[0] == '/blog/' and '/blog/' in page.url) %} aria-current="page"{% endif %}>{{ item[1] }}</a></li>
+        {%- endfor %}
+        <li><a class="btn btn-orange" href="/support/#donate">Donate</a></li>
+      </ul>
+    </nav>
   </div>
-  <nav class="tabs" aria-label="Main">
-    <ul>
-      {%- set nav = [["/","Home"],["/platform/","Platform"],["/strategy/","Strategy & Policy"],["/blog/","Blog"],["/news/","News"],["/appointees/","Appointees"],["/support/","Support"]] %}
-      {%- for item in nav %}
-      <li><a href="{{ item[0] }}"{% if page.url == item[0] or (item[0] == '/blog/' and '/blog/' in page.url) %} aria-current="page"{% endif %}>{{ item[1] }}</a></li>
-      {%- endfor %}
-    </ul>
-  </nav>
 </header>
 <main>
-{% if pageKey %}{% set hero = pages[pageKey] %}
-<div class="page-head sunburst"><div class="wrap"><span class="eyebrow">{{ hero.eyebrow }}</span><h1>{{ hero.title }}</h1><p class="measure">{{ hero.intro }}</p></div></div>
+{% if pageKey and pages[pageKey] %}{% set hero = pages[pageKey] %}
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow light">{{ hero.eyebrow }}</span>
+    <h1>{{ hero.title }}</h1>
+    {% if hero.intro %}<p>{{ hero.intro }}</p>{% endif %}
+  </div>
+  {% set thin = true %}{% include "horizon.njk" %}
+</section>
 {% endif %}
 {{ content | safe }}
 </main>
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <div class="foot-grid">
-      <div style="display:grid;gap:14px;align-content:start">
-        <a class="logo" href="/"><img class="wm" src="/assets/wordmark-white.svg" alt="Jeff Talman Mayor" width="220" height="83"></a>
-        <p>{{ site.tagline | join(" • ") }}</p>
-        {% set light = true %}{% set compact = true %}{% include "social.njk" %}
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="name">JEFF TALMAN</span>
+        <div class="horizon" aria-hidden="true"><div class="bar"></div><div class="sky">{% include "skyline.njk" %}</div></div>
+        <span class="office">{{ (site.office or "Knoxville Mayor") | upper }}</span>
+        <p style="margin-top:10px">{{ site.tagline | join(" • ") }}</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="/platform/">Platform</a></li><li><a href="/strategy/">Strategy &amp; Policy</a></li><li><a href="/blog/">Blog</a></li><li><a href="/news/">News</a></li><li><a href="/appointees/">Appointees</a></li></ul></div>
-      <div><h4>Get involved</h4><ul><li><a href="/support/#volunteer">Volunteer</a></li><li><a href="/support/#donate">Donate</a></li><li><a href="/support/">Yard signs</a></li><li>{{ site.info_email }}</li></ul></div>
+      <div class="foot-links">
+        <div><h4>Explore</h4><ul><li><a href="/about/">About Jeff</a></li><li><a href="/platform/">Platform</a></li><li><a href="/strategy/">Strategy &amp; Policy</a></li><li><a href="/blog/">Blog</a></li><li><a href="/news/">News</a></li><li><a href="/appointees/">Appointees</a></li></ul></div>
+        <div><h4>Get involved</h4><ul><li><a href="/support/#volunteer">Volunteer</a></li><li><a href="/support/#donate">Donate</a></li><li><a href="/support/#volunteer">Yard signs</a></li>{% if site.phone %}<li>Call or text {{ site.phone }}</li>{% endif %}<li>{{ site.info_email }}</li></ul></div>
+        <div><h4>Follow</h4>{% set light = true %}{% set compact = true %}{% include "social.njk" %}</div>
+      </div>
     </div>
     <div class="paid"><b>{{ site.paid_for }}</b><span>{{ site.footer_line }}</span></div>
   </div>

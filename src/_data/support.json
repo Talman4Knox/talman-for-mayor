@@ -24,17 +24,20 @@
     {
       "title": "Yard signs & buttons",
       "text": "Show your support on your street. Check \"Yard sign\" on the volunteer form and we'll deliver a sign or buttons.",
-      "image": "/assets/button-round.svg"
+      "image": "",
+      "show_social": false
     },
     {
       "title": "Spread the word",
       "text": "Follow, share and repost. Every share reaches a neighbor we haven't met yet.",
-      "image": ""
+      "image": "",
+      "show_social": true
     },
     {
       "title": "Register to vote",
       "text": "Make sure you're registered for the 2027 city election at [GoVoteTN.com](https://www.govotetn.com) and [KnoxVotes.org](https://www.knoxvotes.org).",
-      "image": ""
+      "image": "",
+      "show_social": false
     }
   ]
 }

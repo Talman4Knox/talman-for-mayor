@@ -6,11 +6,16 @@ pageKey: platform
 ---
 <div class="wrap">
 {%- for p in pillars.pillars %}
-  <div class="plat" id="{{ p.name | slugify }}">
-    <div class="plat-label"><div class="bar"></div><h2>{{ p.name }}</h2><p>{{ p.platform_intro }}</p></div>
+  <section class="plat" id="{{ p.name | slugify }}">
+    <div class="plat-label">
+      <span class="tab">{{ "0" + loop.index if loop.index < 10 else loop.index }}</span>
+      <h2>{{ p.name }}</h2>
+      {% if p.headline %}<p class="pillar-head">{{ p.headline }}</p>{% endif %}
+      <p>{{ p.platform_intro }}</p>
+    </div>
     <div class="commit">
       {%- for c in p.commitments %}<div><b>{{ c.title }}</b><p>{{ c.text }}</p></div>{% endfor %}
     </div>
-  </div>
+  </section>
 {%- endfor %}
 </div>

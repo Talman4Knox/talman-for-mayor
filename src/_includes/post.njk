@@ -3,8 +3,8 @@ layout: base.njk
 ---
 <article class="article">
   <div class="wrap">
-    <a href="/blog/" style="font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px">← All posts</a>
-    <div class="meta"><span class="chip{% if category != 'Safety' %} orange{% endif %}">{{ category }}</span><span>{{ date | longDate }}</span></div>
+    <a class="more" href="/blog/">← All posts</a>
+    <div class="meta"><span class="chip{% if category == 'Safety' or category == 'Prosperity' %} hot{% endif %}">{{ category }}</span><span>{{ date | longDate }}</span></div>
     <h1>{{ title }}</h1>
     {% if image %}<img class="feature-img" src="{{ image }}" alt="">{% endif %}
     <div class="prose">{{ content | safe }}</div>

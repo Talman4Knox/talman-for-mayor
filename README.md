@@ -1,6 +1,6 @@
 # Talman for Mayor website
 
-This folder is the whole campaign website. After the one-time setup below, Jeff and the team edit everything at **talmanformayor.com/admin**: blog posts, news, every line of text, photos, and the order of the home page sections. Each save goes live in about a minute. Nobody needs to touch code.
+This folder is the whole campaign website. After the one-time setup below, Jeff and the team edit everything at **talmanforknoxville.com/admin**: blog posts, news, every line of text, photos, and the order of the home page sections. Each save goes live in about a minute. Nobody needs to touch code.
 
 ## One-time setup (about 30 minutes)
 
@@ -26,23 +26,25 @@ You need a free GitHub account (stores the files) and a free Netlify account (ho
 2. Under **Forms → Form notifications**, add an email notification to the campaign inbox.
 Sign-ups also appear under the **Forms** tab, where you can download them as a spreadsheet.
 
-**5. Connect TalmanForMayor.com**
-**Domain management → Add a domain**, enter `talmanformayor.com`, and follow the steps. Netlify tells you exactly which DNS records to set at the company where the domain is registered. HTTPS turns on automatically.
+**5. Connect TalmanForKnoxville.com**
+**Domain management → Add a domain**, enter `talmanforknoxville.com`, and follow the steps. Netlify tells you exactly which DNS records to set at the company where the domain is registered. HTTPS turns on automatically.
 
 ## Before launch, in the editor
 - **Pages & settings → Site settings:** paste the real donation link (WinRed, Anedot, etc.) and fix the Instagram, X, YouTube and TikTok links. Confirm the paid-for line and treasurer. Turn off **Show the draft notice**.
 - **Home page → Hero:** upload a high-resolution photo of Jeff.
 - Replace the placeholder quotes, blog posts and news items.
 
-## Everyday editing (go to talmanformayor.com/admin)
+## Everyday editing (go to talmanforknoxville.com/admin)
 | To change… | Open |
 |---|---|
 | Write or edit a blog post | **Blog posts** → New Blog post |
 | Add an event, endorsement or press story | **News & events** |
 | Slogan, tagline, social links, donate link, footer | **Pages & settings → Site settings** |
 | Home page text, quotes, photo, buttons | **Pages & settings → Home page** |
-| Move, add or remove home page sections | **Home page** → drag sections up or down, or **Add sections** (Text + image, orange banner, etc.) |
-| Unity / Safety / Prosperity text | **Pages & settings → Pillars** (drag to change the order) |
+| About Jeff page and the Why I'm Running letter | **Pages & settings → About Jeff page** |
+| Campaign phone number, office line | **Pages & settings → Site settings** |
+| Move, add or remove home page sections | **Home page** → drag sections up or down, or **Add sections** (Straight talk, Neighbor Challenge, Strategy & Policy tiles, Why I'm running, Join the conversation, sign-up form, Text + image, orange banner) |
+| Unity / Safety / Prosperity text and one-line promises | **Pages & settings → Pillars** (drag to change the order) |
 | Policy briefs | **Pages & settings → Strategy & Policy briefs** |
 | Announce an appointee | **Pages & settings → Appointees** → add the person's name and photo |
 | Page titles and intros | **Pages & settings → Page headings** |
@@ -51,8 +53,10 @@ Sign-ups also appear under the **Forms** tab, where you can download them as a s
 Photos uploaded in the editor are saved automatically. Press **Publish** when you're done; the live site updates in about a minute.
 
 ## Brand rules
-- The logo and sunburst art in `src/assets` come straight from the approved print files. Never stretch or squash them.
-- The campaign typeface is Futura. The site uses Jost, a free Futura look-alike, and switches to real Futura automatically for visitors who have it installed. For an exact match everywhere, add a Futura web-font license (Adobe Fonts includes Futura PT) and ask your developer to add its stylesheet link to `src/_includes/base.njk`.
+- Navy (#12284A) and white, with orange (#F6820D) as the accent only.
+- The Knoxville skyline (Sunsphere, downtown, the two bridges) sits on an orange line under the name, as on the yard signs. Its file is `src/_includes/skyline.njk` (and `src/assets/skyline.svg`). If the designer supplies an official vector, replace those two.
+- Type: Montserrat for headlines and the name, Figtree for body text (both free from Google Fonts).
+- The office line reads "Knoxville Mayor."
 
 ## For a developer
 Eleventy 3 static site plus Decap CMS 3 (git-gateway backend, Netlify Identity). Content lives in `src/_data/*.json`, `src/blog/*.md` and `src/news/*.md`; the editor config is in `src/admin/config.yml`. Run it locally with `npm install` then `npm start`.

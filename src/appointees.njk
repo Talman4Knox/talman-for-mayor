@@ -4,14 +4,14 @@ title: Appointees
 permalink: /appointees/
 pageKey: appointees
 ---
-<section><div class="wrap">
+<section class="section"><div class="wrap">
   <div class="principles">
     {%- for p in appointees.principles %}<div><b>{{ p.title }}</b><p>{{ p.text }}</p></div>{% endfor %}
   </div>
   <div class="roles">
   {%- for r in appointees.roles %}
     <div class="role">
-      {% if r.photo %}<img class="photo" src="{{ r.photo }}" alt="{{ r.name }}">{% else %}<div class="avatar">?</div>{% endif %}
+      {% if r.photo %}<img class="photo" src="{{ r.photo }}" alt="{{ r.name }}">{% else %}<div class="avatar" aria-hidden="true">?</div>{% endif %}
       <span class="status">{{ r.name or r.status }}</span>
       <h3>{{ r.title }}</h3>
       <p>{{ r.description }}</p>

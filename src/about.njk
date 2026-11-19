@@ -1,0 +1,64 @@
+---
+layout: base.njk
+title: About Jeff
+permalink: /about/
+---
+<section class="hero">
+  <div class="wrap hero-grid" style="padding-top:48px">
+    <div class="hero-copy">
+      <span class="eyebrow light">{{ about.eyebrow }}</span>
+      <h1 style="font-size:clamp(40px,6vw,80px)">{% for line in about.headline %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>
+      <p class="hero-lede">{{ about.intro }}</p>
+    </div>
+    <div class="hero-photo"><img src="{{ about.photo }}" alt="Jeff Talman" style="max-width:380px"></div>
+  </div>
+  {% set thin = true %}{% include "horizon.njk" %}
+  <div class="hero-foot" style="height:28px"></div>
+</section>
+
+<section class="section" id="why-im-running">
+  <div class="wrap letter-grid">
+    <div>
+      <span class="eyebrow">{{ about.why_eyebrow }}</span>
+      <h2 class="h2">{{ about.why_heading }}</h2>
+      <div class="rule"></div>
+    </div>
+    <article class="letter">
+      {{ about.letter | md | safe }}
+      {% if about.signature %}<p class="sig">— {{ about.signature }}</p>{% endif %}
+    </article>
+  </div>
+</section>
+
+{% if about.quote %}
+<section class="quote-band">
+  <div class="wrap">
+    <p>“{{ about.quote }}”</p>
+    <span class="eyebrow" style="color:var(--navy)">Jeff Talman</span>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="wrap why-grid" style="align-items:flex-start">
+    <div class="why-photo">{% if about.bio_photo %}<img src="{{ about.bio_photo }}" alt="{{ about.bio_photo_alt }}">{% else %}<div class="photo-ph">[Add a photo of Jeff with family or neighbors]</div>{% endif %}</div>
+    <div class="why-copy" style="gap:28px">
+      <div class="stack" style="gap:12px"><span class="eyebrow">{{ about.bio_eyebrow }}</span><h2>{{ about.bio_heading }}</h2></div>
+      <dl class="facts">
+        {%- for f in about.facts %}
+        <div><dt>{{ f.label }}</dt><dd>{{ f.text }}</dd></div>
+        {%- endfor %}
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="dark cta-band">
+  <div class="wrap">
+    <h2>{{ about.cta_heading }}</h2>
+    <div class="hero-actions">
+      <a class="btn btn-orange" href="/support/#volunteer">Volunteer</a>
+      {% if site.phone %}<a class="btn btn-outline" href="tel:{{ site.phone | replace('(', '') | replace(')', '') | replace(' ', '') | replace('-', '') }}">Call or text {{ site.phone }}</a>{% endif %}
+    </div>
+  </div>
+</section>

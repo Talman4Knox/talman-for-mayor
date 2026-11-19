@@ -2,20 +2,26 @@
   "sections": [
     {
       "type": "hero",
-      "logo": "/assets/sign-top.svg",
-      "photo": "/assets/jeff.jpg",
-      "photo_alt": "Jeff Talman in a navy suit and orange tie, smiling",
-      "show_slogan": true,
-      "lede": "Knoxville is growing, and there is no stop button. Jeff Talman will steer that growth with safe streets, a city that is easy to do business in, and neighbors who trust each other again.",
-      "primary_label": "Join the campaign",
-      "primary_link": "/support/#volunteer",
-      "secondary_label": "Read the platform",
-      "secondary_link": "/platform/"
+      "eyebrow": "City election · 2027",
+      "headline": [
+        "No tax increases.",
+        "Safe streets.",
+        "Accountable leadership."
+      ],
+      "lede": "Jeff Talman will hold the line on taxes, back our police and firefighters so every neighborhood is safe, and open City Hall's books and decisions to the public, because city government should answer to you.",
+      "photo": "/assets/jeff-cutout.png",
+      "photo_alt": "Jeff Talman",
+      "primary_label": "Stand with Jeff",
+      "primary_link": "#stand",
+      "show_phone_button": true,
+      "secondary_label": "",
+      "secondary_link": "",
+      "show_tagline_bar": true
     },
     {
       "type": "quotes",
       "eyebrow": "In Jeff's words",
-      "heading": "Straight talk for Knoxville",
+      "heading": "Straight talk for Knoxville.",
       "quotes": [
         {
           "text": "A city that can't keep its neighborhoods safe can't keep its promises. Safety comes first, and it comes for every block.",
@@ -33,27 +39,83 @@
     },
     {
       "type": "pillars",
-      "eyebrow": "The plan",
-      "heading": "Three promises to Knoxville"
+      "eyebrow": "The three pillars",
+      "heading": "Three promises to Knoxville.",
+      "intro": "Every policy in this campaign comes back to one of these. They're how Jeff will measure City Hall, and how you can measure him."
     },
     {
       "type": "challenge",
       "eyebrow": "Take the Neighbor Challenge",
-      "heading": "Unity starts with you",
+      "heading": "Unity starts with you.",
       "body": "This campaign is about more than votes. Jeff is challenging every Knoxvillian to do three small things this week, and then tell him about it. Show us how you filled someone's bucket.",
       "button_label": "Share your story",
       "button_link": "/support/#story",
       "steps": [
-        "Shake a hand",
-        "Talk to a stranger",
-        "Pick up a piece of trash",
-        "Tell Jeff about it"
+        "Shake a hand.",
+        "Talk to a stranger.",
+        "Pick up a piece of trash.",
+        "Tell Jeff about it."
       ]
+    },
+    {
+      "type": "strategy",
+      "eyebrow": "Strategy & Policy",
+      "heading": "How the plan gets done.",
+      "link_label": "See the full strategy & policy",
+      "link": "/strategy/",
+      "items": [
+        {
+          "title": "Zero tax pledge.",
+          "text": "No property tax increase and no sales tax increase while he is mayor. City Hall will live within its means."
+        },
+        {
+          "title": "No one should freeze to death in Knoxville.",
+          "text": "Churches and faith communities are ready to open their doors on the coldest nights. Jeff will cut the red tape so they can."
+        },
+        {
+          "title": "New leadership at KPD.",
+          "text": "A search for a police chief who will restore trust, rebuild morale and put officers back on our streets."
+        },
+        {
+          "title": "A mental health hospital for Knoxville.",
+          "text": "With Knox County, the state and our health systems, so a crisis doesn't end in jail, the ER or on the street."
+        },
+        {
+          "title": "Return power to the people.",
+          "text": "Charter amendments to take the mayor out of running City Council and move city elections to state election dates."
+        },
+        {
+          "title": "[Item 6]",
+          "text": "[To come.]"
+        }
+      ]
+    },
+    {
+      "type": "why",
+      "eyebrow": "About Jeff",
+      "heading": "Why I'm running.",
+      "photo": "",
+      "photo_alt": "",
+      "body": "I've spent 24 years helping Knoxville families buy and fix up their homes. Lately, the conversations at those kitchen tables have changed. Taxes are up, neighborhoods feel less safe, and too many people tell me City Hall stopped listening. I'm running because Knoxville families deserve more than getting by.",
+      "quote": "It is more dangerous to sit on the sidelines and stay silent when mistakes are being made.",
+      "link_label": "Read Jeff's story",
+      "link": "/about/"
     },
     {
       "type": "social",
       "eyebrow": "Follow the campaign",
-      "heading": "Join the conversation"
+      "heading": "Join the conversation."
+    },
+    {
+      "type": "stand",
+      "heading": "Stand with Jeff.",
+      "body": "Knock doors, host a neighborhood meet-and-greet, or put a Jeff Talman sign in your yard.",
+      "options": [
+        "Request a yard sign",
+        "Volunteer",
+        "Host a meet-and-greet"
+      ],
+      "button_label": "I'm in"
     }
   ]
 }

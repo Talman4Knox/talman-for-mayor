@@ -2,6 +2,7 @@
   "pillars": [
     {
       "name": "Unity",
+      "headline": "Same rules for everyone.",
       "summary": "A high-trust city where neighbors, the County and the State pull in the same direction.",
       "home_points": [
         "Civic engagement and neighborhood pride, block by block",
@@ -39,11 +40,12 @@
     },
     {
       "name": "Safety",
+      "headline": "Protect our families and neighborhoods.",
       "summary": "Every neighborhood protected by a fully staffed, well-supported police and fire service.",
       "home_points": [
         "Recruit, train and keep KPD officers, with clear rules of engagement",
         "Fully staff and equip the Knoxville Fire Department",
-        "Close coordination with UT Police around campus and downtown",
+        "Close coordination with UT Police, the Sheriff and the DA",
         "Treat homelessness and mental health together, with the County"
       ],
       "platform_intro": "A safe city is the foundation for everything else. Jeff will back the people who keep us safe and hold the system to a high standard.",
@@ -76,14 +78,15 @@
     },
     {
       "name": "Prosperity",
-      "summary": "An economic development strategy built on making Knoxville the easiest city in Tennessee to build in.",
+      "headline": "From surviving to thriving.",
+      "summary": "Knoxville families shouldn't just get by. Jeff's plan is built to help them get ahead: lighter burdens, more opportunity, and a city that's easy to build and grow in.",
       "home_points": [
         "No new sales or property tax increases",
         "Faster, simpler permitting and fewer regulatory roadblocks",
         "More homes and a real path to homeownership",
         "Roll back reckless spending"
       ],
-      "platform_intro": "An economic development strategy built on ease of doing business, so growth pays for itself instead of coming out of your pocket.",
+      "platform_intro": "There's a difference between surviving and thriving. Jeff's economic plan is built on ease of doing business, so growth pays for itself instead of coming out of your pocket.",
       "commitments": [
         {
           "title": "Hold the line on taxes",
@@ -98,8 +101,8 @@
           "text": "Make it easier to build the homes Knoxville needs, at every price point."
         },
         {
-          "title": "Affordability & homeownership",
-          "text": "Keep taxes in check and widen the path to owning a home, the surest way families build wealth."
+          "title": "A path to homeownership",
+          "text": "Keep taxes in check and widen the path to owning a home, the surest way families build wealth and put down roots."
         },
         {
           "title": "Roll back reckless spending",

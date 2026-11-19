@@ -1,8 +1,21 @@
 {
-  "press_email": "press@talmanforknoxville.com",
-  "draft_banner": "Draft site for internal review. Quotes, blog posts and news items are placeholders until Jeff approves them.",
-  "info_email": "info@talmanforknoxville.com",
+  "title": "Jeff Talman for Knoxville Mayor",
+  "office": "Knoxville Mayor",
+  "kicker": "City election · 2027",
+  "tagline": [
+    "Unity",
+    "Safety",
+    "Prosperity"
+  ],
+  "description": "Jeff Talman for Knoxville Mayor. No tax increases. Safe streets. Accountable leadership.",
+  "phone": "(865) 406-6170",
   "show_draft_banner": true,
+  "draft_banner": "Draft site for internal review. Quotes, blog posts and news items are placeholders until Jeff approves them.",
+  "donate_url": "https://secure.anedot.com/REPLACE-WITH-CAMPAIGN-LINK",
+  "info_email": "info@talmanforknoxville.com",
+  "press_email": "press@talmanforknoxville.com",
+  "paid_for": "Paid for by Campaign to Elect Jeff Talman · Ernie Roberts, Treasurer",
+  "footer_line": "TalmanForKnoxville.com · Knoxville, Tennessee",
   "social": [
     {
       "network": "Facebook",
@@ -24,16 +37,5 @@
       "network": "TikTok",
       "url": "https://www.tiktok.com/@talmanformayor"
     }
-  ],
-  "tagline": [
-    "Unity",
-    "Safety",
-    "Prosperity"
-  ],
-  "kicker": "City of Knoxville · 2027",
-  "paid_for": "Paid for by Campaign to Elect Jeff Talman · Ernie Roberts, Treasurer",
-  "footer_line": "TalmanForKnoxville.com · Knoxville, Tennessee",
-  "title": "Jeff Talman for Mayor",
-  "slogan": "The Change We Need.",
-  "donate_url": "https://secure.anedot.com/REPLACE-WITH-CAMPAIGN-LINK"
+  ]
 }
