@@ -1,40 +1,40 @@
 {
   "pillars": [
     {
-      "name": "Unity",
-      "headline": "Same rules for everyone.",
-      "summary": "A high-trust city where neighbors, the County and the State pull in the same direction.",
+      "name": "Prosperity",
+      "headline": "From surviving to thriving.",
+      "summary": "Knoxville families shouldn't just get by. Jeff's plan is built to help them get ahead: lighter burdens, more opportunity, and a city that's easy to build and grow in.",
       "home_points": [
-        "Civic engagement and neighborhood pride, block by block",
-        "Real alignment with Knox County and the State of Tennessee",
-        "Transparency and accountability from City Hall",
-        "Growing together, so every part of the city shares the gains"
+        "No new sales or property tax increases",
+        "Faster, simpler permitting and fewer regulatory roadblocks",
+        "More homes and a real path to homeownership",
+        "Roll back reckless spending"
       ],
-      "platform_intro": "Knoxville works best as a high-trust city. Jeff will lead with neighborliness and govern in the open.",
+      "platform_intro": "There's a difference between surviving and thriving. Jeff's economic plan is built on ease of doing business, so growth pays for itself instead of coming out of your pocket.",
       "commitments": [
         {
-          "title": "Civic engagement",
-          "text": "The Neighbor Challenge, open town halls and real ways for residents to shape decisions."
+          "title": "Hold the line on taxes",
+          "text": "No new sales or property tax increases. Spending discipline first."
         },
         {
-          "title": "Growing together",
-          "text": "Make sure every part of the city, not only downtown, shares in Knoxville's growth."
+          "title": "Permitting that works",
+          "text": "Clear timelines, one point of contact and fewer regulatory roadblocks."
         },
         {
-          "title": "Buy-in for safety & prosperity",
-          "text": "Build plans with neighborhoods, so they last beyond one administration."
+          "title": "Residential growth",
+          "text": "Make it easier to build the homes Knoxville needs, at every price point."
         },
         {
-          "title": "County alignment",
-          "text": "Partner with Knox County on homelessness, mental health, schools and public safety."
+          "title": "A path to homeownership",
+          "text": "Keep taxes in check and widen the path to owning a home, the surest way families build wealth and put down roots."
         },
         {
-          "title": "Working with the State",
-          "text": "A productive relationship with Nashville that brings resources home."
+          "title": "Roll back reckless spending",
+          "text": "A line-by-line review of the city budget and an end to discretionary \"wanna-do\" projects."
         },
         {
-          "title": "Accountability & transparency",
-          "text": "Published goals, open budgets and regular reports on what City Hall delivered."
+          "title": "Jobs and opportunity",
+          "text": "A business-friendly city that helps employers and wage-earners grow."
         }
       ]
     },
@@ -77,40 +77,40 @@
       ]
     },
     {
-      "name": "Prosperity",
-      "headline": "From surviving to thriving.",
-      "summary": "Knoxville families shouldn't just get by. Jeff's plan is built to help them get ahead: lighter burdens, more opportunity, and a city that's easy to build and grow in.",
+      "name": "Unity",
+      "headline": "Same rules for everyone.",
+      "summary": "A high-trust city where neighbors, the County and the State pull in the same direction.",
       "home_points": [
-        "No new sales or property tax increases",
-        "Faster, simpler permitting and fewer regulatory roadblocks",
-        "More homes and a real path to homeownership",
-        "Roll back reckless spending"
+        "Civic engagement and neighborhood pride, block by block",
+        "Real alignment with Knox County and the State of Tennessee",
+        "Transparency and accountability from City Hall",
+        "Growing together, so every part of the city shares the gains"
       ],
-      "platform_intro": "There's a difference between surviving and thriving. Jeff's economic plan is built on ease of doing business, so growth pays for itself instead of coming out of your pocket.",
+      "platform_intro": "Knoxville works best as a high-trust city. Jeff will lead with neighborliness and govern in the open.",
       "commitments": [
         {
-          "title": "Hold the line on taxes",
-          "text": "No new sales or property tax increases. Spending discipline first."
+          "title": "Civic engagement",
+          "text": "The Neighbor Challenge, open town halls and real ways for residents to shape decisions."
         },
         {
-          "title": "Permitting that works",
-          "text": "Clear timelines, one point of contact and fewer regulatory roadblocks for builders and small businesses."
+          "title": "Growing together",
+          "text": "Make sure every part of the city, not only downtown, shares in Knoxville's growth."
         },
         {
-          "title": "Residential growth",
-          "text": "Make it easier to build the homes Knoxville needs, at every price point."
+          "title": "Buy-in for safety & prosperity",
+          "text": "Build plans with neighborhoods, so they last beyond one administration."
         },
         {
-          "title": "A path to homeownership",
-          "text": "Keep taxes in check and widen the path to owning a home, the surest way families build wealth and put down roots."
+          "title": "County alignment",
+          "text": "Partner with Knox County on homelessness, mental health, schools and public safety."
         },
         {
-          "title": "Roll back reckless spending",
-          "text": "A line-by-line review of the city budget and an end to discretionary \"wanna-do\" projects."
+          "title": "Working with the State",
+          "text": "A productive relationship with Nashville that brings resources home."
         },
         {
-          "title": "Jobs and opportunity",
-          "text": "A business-friendly city that attracts employers and helps local owners grow."
+          "title": "Accountability & transparency",
+          "text": "Published goals, open budgets and regular reports on what City Hall delivered."
         }
       ]
     }
