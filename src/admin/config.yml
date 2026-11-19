@@ -164,13 +164,26 @@ collections:
       name: sections
       widget: list
       types:
-      - label: Hero (headline, photo, buttons)
+      - label: Hero (Jeff's name and photo, then the big headline)
         name: hero
         widget: object
         summary: Hero
         fields:
-        - label: Small label above headline
+        - label: Small label above the name
           name: eyebrow
+          widget: string
+          required: false
+        - label: Name lines (one per line)
+          name: name
+          widget: list
+        - label: Jeff's photo (cut-out on transparent background)
+          name: photo
+          widget: image
+        - label: Photo description (for screen readers)
+          name: photo_alt
+          widget: string
+        - label: Small label above the headline
+          name: kicker
           widget: string
           required: false
         - label: Headline lines (one per line)
@@ -179,12 +192,6 @@ collections:
         - label: Intro paragraph
           name: lede
           widget: text
-        - label: Jeff's photo (cut-out on transparent background works best)
-          name: photo
-          widget: image
-        - label: Photo description (for screen readers)
-          name: photo_alt
-          widget: string
         - label: Orange button text
           name: primary_label
           widget: string
@@ -361,6 +368,10 @@ collections:
           name: button_label
           widget: string
           default: I'm in
+        - label: Show the yard sign picture?
+          name: show_yard_sign
+          widget: boolean
+          default: true
       - label: Text + image
         name: text_image
         widget: object
@@ -697,6 +708,11 @@ collections:
         required: false
       - label: Show social media buttons?
         name: show_social
+        widget: boolean
+        default: false
+        required: false
+      - label: Show the yard sign picture?
+        name: show_yard_sign
         widget: boolean
         default: false
         required: false

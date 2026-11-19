@@ -45,7 +45,7 @@ pageKey: support
   <div class="ways">
   {%- for c in support.cards %}
     <div class="card">
-      {% if c.image %}<img src="{{ c.image }}" alt="" style="width:120px;height:auto">{% endif %}
+      {% if c.show_yard_sign %}<div class="sign-wrap">{% include "yardsign.njk" %}</div>{% elif c.image %}<img src="{{ c.image }}" alt="" style="width:120px;height:auto">{% endif %}
       <h3>{{ c.title }}</h3>
       <div>{{ c.text | md | safe }}</div>
       {% if c.show_social %}{% set light = false %}{% set compact = true %}{% include "social.njk" %}{% endif %}

@@ -1,12 +1,17 @@
 # Upgrading the live site to the new design
 
+This package includes everything from the earlier design update plus: the redrawn Gay Street and Henley Street bridges in the skyline, the new home page hero (Jeff in front of his name, standing on the skyline), and the editorial-style blog. If you never uploaded the earlier update, just use this one.
+
 This update changes how the site looks and adds the About Jeff page. It does **not** touch editor logins: those are stored in Netlify Identity, not in these files. Your blog posts and news items are not included in this package, so they stay exactly as they are.
+
+
+Latest changes in this package: the skyline uses one symmetrical Henley Street Bridge (five arches, the largest in the middle); the logo is stacked so "JEFF TALMAN", the skyline and "KNOXVILLE MAYOR" are the same width in the header and footer; the skyline is solid where it overlaps Jeff's photo; the footer reads "Paid for by Talman for Knoxville, Ernie Roberts, Treasurer"; and a picture of the yard sign now appears next to the sign-up form on the home page and on the Support page (each can be switched off in the editor).
 
 ## Steps (about 10 minutes)
 
 1. **Open your GitHub repo in Chrome** (not Safari) and click **Add file → Upload files**.
 2. **Drag in everything from this folder:** the `src` folder plus `README.md`, `UPGRADE.md`, `netlify.toml`, `package.json`, `package-lock.json` and `eleventy.config.js`. Files with the same name are replaced; nothing else is deleted.
-   - **If your team has changed Site settings in the editor** (social links, donation link, emails), open `src` → `_data` in this folder and **leave out `site.json`** so those changes are kept. Afterwards, add the campaign phone number and "Knoxville Mayor" in the editor under **Pages & settings → Site settings**.
+   - **If your team has changed Site settings in the editor** (social links, donation link, emails), open `src` → `_data` in this folder and **leave out `site.json`** so those changes are kept. Afterwards, go to **Pages & settings → Site settings** in the editor and set the phone number, "Knoxville Mayor", and the paid-for line to "Paid for by Talman for Knoxville, Ernie Roberts, Treasurer".
 3. **Click Commit changes.** Netlify rebuilds automatically; check the **Deploys** tab says **Published** after a minute or two.
 4. **Sign in at /admin as usual.** Everything is now editable there, including the new About Jeff page.
 

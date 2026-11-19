@@ -4,32 +4,47 @@ title: Blog
 permalink: /blog/
 pageKey: blog
 ---
-<section class="section"><div class="wrap side-grid">
-  <div class="feed">
-  {%- for post in collections.posts | reverse %}
-    <article class="post">
-      <div class="meta"><span class="chip{% if post.data.category == 'Safety' or post.data.category == 'Prosperity' %} hot{% endif %}">{{ post.data.category }}</span><span>{{ post.date | shortDate }}</span></div>
-      <div class="body">
-        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
-        {% if post.data.image %}<img class="post-thumb" src="{{ post.data.image }}" alt="">{% endif %}
-        <p>{{ post.data.summary }}</p>
-        <a class="more" href="{{ post.url }}">Read more →</a>
+{%- set posts = collections.posts | reverse %}
+<section class="editorial">
+  <div class="wrap">
+  {%- if posts.length %}
+    {%- set lead = posts[0] %}
+    <article class="ed-lead">
+      <a class="ed-lead-img" href="{{ lead.url }}">{% if lead.data.image %}<img src="{{ lead.data.image }}" alt="">{% else %}<span class="ed-ph" aria-hidden="true">{% include "skyline.njk" %}</span>{% endif %}</a>
+      <div class="ed-lead-copy">
+        <span class="ed-kicker">Latest · {{ lead.data.category }}</span>
+        <h2><a href="{{ lead.url }}">{{ lead.data.title }}</a></h2>
+        <p class="ed-dek">{{ lead.data.summary }}</p>
+        <p class="ed-by">By Jeff Talman · {{ lead.date | longDate }}</p>
       </div>
     </article>
+    <div class="ed-columns">
+      <div class="ed-list">
+      {%- for post in posts %}{% if not loop.first %}
+        <article class="ed-item">
+          <span class="ed-kicker">{{ post.data.category }}</span>
+          <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+          <p>{{ post.data.summary }}</p>
+          <span class="ed-by">{{ post.date | longDate }}</span>
+        </article>
+      {%- endif %}{% endfor %}
+      </div>
+      <aside class="ed-aside">
+        <h3>Get Jeff's posts by email</h3>
+        <p>New posts on Unity, Safety and Prosperity, straight to your inbox.</p>
+        <form class="f" name="newsletter" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
+          <input type="hidden" name="form-name" value="newsletter">
+          <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+          <label for="blog-email">Email<input id="blog-email" name="email" type="email" required placeholder="you@example.com"></label>
+          <button class="btn btn-orange" type="submit">Subscribe</button>
+        </form>
+        <div class="ed-aside-rule"></div>
+        <h3>Listen to the podcast</h3>
+        <p>Conversations with Knoxville neighbors, business owners and guests. Episodes coming soon.</p>
+      </aside>
+    </div>
   {%- else %}
-    <p>New posts coming soon.</p>
-  {%- endfor %}
+    <p class="ed-dek">New posts coming soon.</p>
+  {%- endif %}
   </div>
-  <aside class="aside">
-    <h3>Get new posts</h3>
-    <p class="note">Sign up and Jeff's posts land in your inbox.</p>
-    <form class="f" name="newsletter" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
-      <input type="hidden" name="form-name" value="newsletter">
-      <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
-      <label for="blog-email">Email<input id="blog-email" name="email" type="email" required placeholder="you@example.com"></label>
-      <button class="btn btn-orange" type="submit">Subscribe</button>
-    </form>
-    <h3 style="margin-top:8px">Listen to the podcast</h3>
-    <p class="note">Conversations with Knoxville neighbors, business owners and guests. Episodes coming soon.</p>
-  </aside>
-</div></section>
+</section>

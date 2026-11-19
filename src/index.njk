@@ -3,11 +3,20 @@ layout: base.njk
 ---
 {%- for s in home.sections %}
 {%- if s.type == "hero" %}
+<section class="name-hero">
+  <span class="eyebrow light">{{ s.eyebrow or (site.tagline | join(" · ")) }}</span>
+  <h1 class="giant">{% for line in s.name %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>
+  <div class="name-photo"><img src="{{ s.photo }}" alt="{{ s.photo_alt }}"></div>
+  {% set thin = false %}{% include "horizon.njk" %}
+  <p class="office">{{ (site.office or "Knoxville Mayor") | upper }}</p>
+</section>
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow light">{{ s.eyebrow or site.kicker }}</span>
-      <h1>{% for line in s.headline %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h1>
+  <div class="wrap headline-grid">
+    <div class="headline-copy">
+      {% if s.kicker %}<span class="eyebrow light">{{ s.kicker }}</span>{% endif %}
+      <h2 class="big-head">{% for line in s.headline %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</h2>
+    </div>
+    <div class="headline-side">
       <p class="hero-lede">{{ s.lede }}</p>
       <div class="hero-actions">
         <a class="btn btn-orange" href="{{ s.primary_link }}">{{ s.primary_label }}</a>
@@ -15,10 +24,7 @@ layout: base.njk
         {% elif s.secondary_label %}<a class="btn btn-outline" href="{{ s.secondary_link }}">{{ s.secondary_label }}</a>{% endif %}
       </div>
     </div>
-    <div class="hero-photo"><img src="{{ s.photo }}" alt="{{ s.photo_alt }}"></div>
   </div>
-  {% set thin = false %}{% include "horizon.njk" %}
-  <div class="hero-foot"></div>
 </section>
 {% if s.show_tagline_bar %}<div class="tagbar">{{ site.tagline | join(" • ") }}</div>{% endif %}
 
@@ -114,6 +120,7 @@ layout: base.njk
     <div>
       <h2>{{ s.heading }}</h2>
       <p>{{ s.body }}</p>
+      {% if s.show_yard_sign %}<figure class="sign-fig">{% include "yardsign.njk" %}<figcaption>Check "Request a yard sign" and we'll bring one to your door.</figcaption></figure>{% endif %}
     </div>
     <form class="f" name="stand-with-jeff" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company">
       <input type="hidden" name="form-name" value="stand-with-jeff">

@@ -2,15 +2,20 @@
   "sections": [
     {
       "type": "hero",
-      "eyebrow": "City election · 2027",
+      "eyebrow": "Unity · Safety · Prosperity",
+      "name": [
+        "JEFF",
+        "TALMAN"
+      ],
+      "photo": "/assets/jeff-cutout.png",
+      "photo_alt": "Jeff Talman",
+      "kicker": "City election · 2027",
       "headline": [
         "No tax increases.",
         "Safe streets.",
         "Accountable leadership."
       ],
       "lede": "Jeff Talman will hold the line on taxes, back our police and firefighters so every neighborhood is safe, and open City Hall's books and decisions to the public, because city government should answer to you.",
-      "photo": "/assets/jeff-cutout.png",
-      "photo_alt": "Jeff Talman",
       "primary_label": "Stand with Jeff",
       "primary_link": "#stand",
       "show_phone_button": true,
@@ -115,7 +120,8 @@
         "Volunteer",
         "Host a meet-and-greet"
       ],
-      "button_label": "I'm in"
+      "button_label": "I'm in",
+      "show_yard_sign": true
     }
   ]
 }

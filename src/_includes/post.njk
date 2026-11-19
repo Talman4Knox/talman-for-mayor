@@ -1,12 +1,23 @@
 ---
 layout: base.njk
 ---
-<article class="article">
-  <div class="wrap">
-    <a class="more" href="/blog/">← All posts</a>
-    <div class="meta"><span class="chip{% if category == 'Safety' or category == 'Prosperity' %} hot{% endif %}">{{ category }}</span><span>{{ date | longDate }}</span></div>
-    <h1>{{ title }}</h1>
-    {% if image %}<img class="feature-img" src="{{ image }}" alt="">{% endif %}
-    <div class="prose">{{ content | safe }}</div>
+<article class="ed-article">
+  <header class="ed-article-head">
+    <div class="wrap">
+      <a class="more" href="/blog/">← Jeff's blog</a>
+      <span class="ed-kicker">{{ category }}</span>
+      <h1>{{ title }}</h1>
+      {% if summary %}<p class="ed-dek">{{ summary }}</p>{% endif %}
+      <p class="ed-by">By Jeff Talman · {{ date | longDate }}</p>
+    </div>
+  </header>
+  {% if image %}<div class="wrap ed-figure"><img src="{{ image }}" alt=""></div>{% endif %}
+  <div class="wrap ed-body">
+    <div class="ed-prose">{{ content | safe }}</div>
+    <div class="ed-sign">
+      <div class="horizon thin" aria-hidden="true"><div class="bar"></div><div class="sky">{% include "skyline.njk" %}</div></div>
+      <p>Jeff Talman is running for {{ site.office or "Knoxville Mayor" }}. <a href="/about/">Why he's running →</a></p>
+      <div class="hero-actions"><a class="btn btn-orange" href="/support/#volunteer">Stand with Jeff</a><a class="btn btn-outline ink" href="/blog/">More posts</a></div>
+    </div>
   </div>
 </article>

@@ -8,7 +8,7 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
 <script>
   // Sends people who click an editor invite or password-reset email to the editor.
@@ -19,10 +19,7 @@
 {% if site.show_draft_banner %}<div class="draft" role="note">{{ site.draft_banner }}</div>{% endif %}
 <header class="mast">
   <div class="wrap mast-row">
-    <a class="brand" href="/" aria-label="{{ site.title }}, home">
-      <span class="brand-name">JEFF TALMAN</span>
-      <span class="brand-line"><span class="sky">{% include "skyline.njk" %}</span><span>{{ (site.office or "Knoxville Mayor") | upper }}</span></span>
-    </a>
+    <a class="brand" href="/" aria-label="{{ site.title }}, home">{% include "lockup.njk" %}</a>
     <nav class="main" aria-label="Main">
       <ul>
         {%- set nav = [["/about/","About Jeff"],["/platform/","Platform"],["/strategy/","Strategy & Policy"],["/blog/","Blog"],["/news/","News"],["/appointees/","Appointees"],["/support/","Support"]] %}
@@ -51,10 +48,8 @@
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <span class="name">JEFF TALMAN</span>
-        <div class="horizon" aria-hidden="true"><div class="bar"></div><div class="sky">{% include "skyline.njk" %}</div></div>
-        <span class="office">{{ (site.office or "Knoxville Mayor") | upper }}</span>
-        <p style="margin-top:10px">{{ site.tagline | join(" • ") }}</p>
+        {% include "lockup.njk" %}
+        <p>{{ site.tagline | join(" • ") }}</p>
       </div>
       <div class="foot-links">
         <div><h4>Explore</h4><ul><li><a href="/about/">About Jeff</a></li><li><a href="/platform/">Platform</a></li><li><a href="/strategy/">Strategy &amp; Policy</a></li><li><a href="/blog/">Blog</a></li><li><a href="/news/">News</a></li><li><a href="/appointees/">Appointees</a></li></ul></div>
