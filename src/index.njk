@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 ---
-{%- for s in home.sections %}
+{%- for s in home.sections %}{% if not s.hide %}
 {%- if s.type == "hero" %}
 <section class="name-hero">
   <span class="eyebrow light">{{ s.eyebrow or (site.tagline | join(" · ")) }}</span>
@@ -164,4 +164,4 @@ layout: base.njk
   </div>
 </section>
 {%- endif %}
-{%- endfor %}
+{%- endif %}{% endfor %}
