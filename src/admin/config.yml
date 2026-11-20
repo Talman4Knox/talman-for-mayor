@@ -117,6 +117,10 @@ collections:
       name: tagline
       widget: list
       hint: Shown in the black bar, in this order
+      field:
+        label: Line
+        name: line
+        widget: string
     - label: Show the draft notice at the top?
       name: show_draft_banner
       widget: boolean
@@ -204,6 +208,11 @@ collections:
         - label: Name lines (one per line)
           name: name
           widget: list
+          field:
+            label: Line
+            name: line
+            widget: string
+          hint: Each line has its own box. Use Add to add a line; commas are fine.
         - label: Jeff's photo (cut-out on transparent background)
           name: photo
           widget: image
@@ -217,6 +226,11 @@ collections:
         - label: Headline lines (one per line)
           name: headline
           widget: list
+          field:
+            label: Line
+            name: line
+            widget: string
+          hint: Each line has its own box. Use Add to add a line; commas are fine.
         - label: Intro paragraph
           name: lede
           widget: text
@@ -318,6 +332,11 @@ collections:
         - label: Steps
           name: steps
           widget: list
+          field:
+            label: Line
+            name: line
+            widget: string
+          hint: Each line has its own box. Use Add to add a line; commas are fine.
       - label: Strategy & Policy tiles
         name: strategy
         widget: object
@@ -427,6 +446,11 @@ collections:
         - label: Checkboxes
           name: options
           widget: list
+          field:
+            label: Line
+            name: line
+            widget: string
+          hint: Each line has its own box. Use Add to add a line; commas are fine.
         - label: Button text
           name: button_label
           widget: string
@@ -509,6 +533,11 @@ collections:
     - label: Headline lines
       name: headline
       widget: list
+      field:
+        label: Line
+        name: line
+        widget: string
+      hint: Each line has its own box. Use Add to add a line; commas are fine.
     - label: Intro
       name: intro
       widget: text
@@ -581,6 +610,11 @@ collections:
       - label: Key points (home page card)
         name: home_points
         widget: list
+        field:
+          label: Line
+          name: line
+          widget: string
+        hint: Each line has its own box. Use Add to add a line; commas are fine.
       - label: Intro (Platform page)
         name: platform_intro
         widget: text
@@ -616,9 +650,19 @@ collections:
       - label: The plan
         name: plan
         widget: list
+        field:
+          label: Line
+          name: line
+          widget: string
+        hint: Each line has its own box. Use Add to add a line; commas are fine.
       - label: First 100 days
         name: first_100
         widget: list
+        field:
+          label: Line
+          name: line
+          widget: string
+        hint: Each line has its own box. Use Add to add a line; commas are fine.
   - label: Appointees
     name: appointees
     file: src/_data/appointees.json
@@ -749,6 +793,11 @@ collections:
     - label: Volunteer checkboxes
       name: volunteer_options
       widget: list
+      field:
+        label: Line
+        name: line
+        widget: string
+      hint: Each line has its own box. Use Add to add a line; commas are fine.
     - label: Thank-you message after signing up
       name: volunteer_thanks
       widget: string
@@ -761,6 +810,11 @@ collections:
     - label: Donation amounts
       name: donate_amounts
       widget: list
+      field:
+        label: Line
+        name: line
+        widget: string
+      hint: Each line has its own box. Use Add to add a line; commas are fine.
     - label: Donation fine print
       name: donate_note
       widget: text
