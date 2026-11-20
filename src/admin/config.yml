@@ -156,6 +156,29 @@ collections:
       - label: Link
         name: url
         widget: string
+  - label: Menu & pages (show, hide, rename or reorder tabs)
+    name: nav
+    file: src/_data/nav.json
+    fields:
+    - label: Menu tabs (drag to reorder; switch off to hide a page)
+      name: items
+      widget: list
+      summary: '{{fields.label}}'
+      fields:
+      - label: Tab name
+        name: label
+        widget: string
+      - label: Page address (don't change)
+        name: url
+        widget: string
+      - label: Show this page?
+        name: show
+        widget: boolean
+        default: true
+    - label: Show the orange Donate button?
+      name: show_donate_button
+      widget: boolean
+      default: true
   - label: Home page
     name: home
     file: src/_data/home.json

@@ -1,0 +1,9 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+# Generated from "Menu & pages" in the editor. Hidden pages redirect to the home page.
+{%- for item in nav.items %}{% if not item.show and item.url != "/" %}
+/{{ item.url | replace("/", "") }}  /  302
+{{ item.url }}*  /  302
+{%- endif %}{% endfor %}

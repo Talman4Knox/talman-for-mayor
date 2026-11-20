@@ -22,11 +22,11 @@
     <a class="brand" href="/" aria-label="{{ site.title }}, home">{% include "lockup.njk" %}</a>
     <nav class="main" aria-label="Main">
       <ul>
-        {%- set nav = [["/about/","About Jeff"],["/platform/","Platform"],["/strategy/","Strategy & Policy"],["/blog/","Blog"],["/news/","News"],["/appointees/","Appointees"],["/support/","Support"]] %}
-        {%- for item in nav %}
-        <li><a href="{{ item[0] }}"{% if page.url == item[0] or (item[0] == '/blog/' and '/blog/' in page.url) %} aria-current="page"{% endif %}>{{ item[1] }}</a></li>
-        {%- endfor %}
-        <li><a class="btn btn-orange" href="/support/#donate">Donate</a></li>
+        {%- for item in nav.items %}{% if item.show %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url or (item.url != '/' and item.url in page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {%- endif %}{% endfor %}
+        {%- set supportOn = false %}{% for item in nav.items %}{% if item.url == "/support/" and item.show %}{% set supportOn = true %}{% endif %}{% endfor %}
+        {% if nav.show_donate_button %}<li><a class="btn btn-orange" href="{{ '/support/#donate' if supportOn else site.donate_url }}">Donate</a></li>{% endif %}
       </ul>
     </nav>
   </div>
@@ -52,8 +52,8 @@
         <p>{{ site.tagline | join(" • ") }}</p>
       </div>
       <div class="foot-links">
-        <div><h4>Explore</h4><ul><li><a href="/about/">About Jeff</a></li><li><a href="/platform/">Platform</a></li><li><a href="/strategy/">Strategy &amp; Policy</a></li><li><a href="/blog/">Blog</a></li><li><a href="/news/">News</a></li><li><a href="/appointees/">Appointees</a></li></ul></div>
-        <div><h4>Get involved</h4><ul><li><a href="/support/#volunteer">Volunteer</a></li><li><a href="/support/#donate">Donate</a></li><li><a href="/support/#volunteer">Yard signs</a></li>{% if site.phone %}<li>Call or text {{ site.phone }}</li>{% endif %}<li>{{ site.info_email }}</li></ul></div>
+        <div><h4>Explore</h4><ul>{% for item in nav.items %}{% if item.show and item.url != "/support/" %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>{% endif %}{% endfor %}</ul></div>
+        <div><h4>Get involved</h4><ul>{% if supportOn %}<li><a href="/support/#volunteer">Volunteer</a></li><li><a href="/support/#donate">Donate</a></li><li><a href="/support/#volunteer">Yard signs</a></li>{% else %}<li><a href="{{ site.donate_url }}">Donate</a></li>{% endif %}{% if site.phone %}<li>Call or text {{ site.phone }}</li>{% endif %}<li>{{ site.info_email }}</li></ul></div>
         <div><h4>Follow</h4>{% set light = true %}{% set compact = true %}{% include "social.njk" %}</div>
       </div>
     </div>

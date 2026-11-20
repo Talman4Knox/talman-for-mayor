@@ -37,6 +37,7 @@ Sign-ups also appear under the **Forms** tab, where you can download them as a s
 ## Everyday editing (go to talmanforknoxville.com/admin)
 | To change… | Open |
 |---|---|
+| Hide, show, rename or reorder menu tabs | **Pages & settings → Menu & pages** |
 | Write or edit a blog post | **Blog posts** → New Blog post |
 | Add an event, endorsement or press story | **News & events** |
 | Slogan, tagline, social links, donate link, footer | **Pages & settings → Site settings** |

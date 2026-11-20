@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "label": "About Jeff",
+      "url": "/about/",
+      "show": true
+    },
+    {
+      "label": "Platform",
+      "url": "/platform/",
+      "show": true
+    },
+    {
+      "label": "Strategy & Policy",
+      "url": "/strategy/",
+      "show": true
+    },
+    {
+      "label": "Blog",
+      "url": "/blog/",
+      "show": true
+    },
+    {
+      "label": "News",
+      "url": "/news/",
+      "show": true
+    },
+    {
+      "label": "Appointees",
+      "url": "/appointees/",
+      "show": true
+    },
+    {
+      "label": "Support",
+      "url": "/support/",
+      "show": true
+    }
+  ],
+  "show_donate_button": true
+}
