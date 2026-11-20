@@ -13,7 +13,7 @@
     {
       "label": "Strategy & Policy",
       "url": "/strategy/",
-      "show": true
+      "show": false
     },
     {
       "label": "Blog",
@@ -28,7 +28,7 @@
     {
       "label": "Appointees",
       "url": "/appointees/",
-      "show": true
+      "show": false
     },
     {
       "label": "Support",
