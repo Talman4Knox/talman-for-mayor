@@ -1,27 +1,27 @@
 {
   "sections": [
     {
-      "type": "hero",
+      "show_tagline_bar": true,
+      "show_phone_button": true,
+      "secondary_link": "",
+      "secondary_label": "",
       "eyebrow": "Unity · Safety · Prosperity",
       "name": [
         "JEFF",
         "TALMAN"
       ],
       "photo": "/assets/jeff-cutout.png",
-      "photo_alt": "Jeff Talman",
       "kicker": "City election · 2027",
       "headline": [
         "No tax increases.",
         "Safe streets.",
         "Accountable leadership."
       ],
-      "lede": "Jeff Talman will hold the line on taxes, back our police and firefighters so every neighborhood is safe, and open City Hall's books and decisions to the public, because city government should answer to you.",
-      "primary_label": "Stand with Jeff",
       "primary_link": "#stand",
-      "show_phone_button": true,
-      "secondary_label": "",
-      "secondary_link": "",
-      "show_tagline_bar": true
+      "primary_label": "Stand with Jeff",
+      "type": "hero",
+      "lede": "Jeff Talman will hold the line on taxes, back our police and firefighters so every neighborhood is safe, and open City Hall's books and decisions to the public, because city government should answer to you.",
+      "photo_alt": "Jeff Talman"
     },
     {
       "type": "quotes",
@@ -93,18 +93,19 @@
           "title": "[Item 6]",
           "text": "[To come.]"
         }
-      ]
+      ],
+      "hide": true
     },
     {
-      "type": "why",
-      "eyebrow": "About Jeff",
-      "heading": "Why I'm running.",
-      "photo": "",
-      "photo_alt": "",
       "body": "I've spent 24 years helping Knoxville families buy and fix up their homes. Lately, the conversations at those kitchen tables have changed. Taxes are up, neighborhoods feel less safe, and too many people tell me City Hall stopped listening. I'm running because Knoxville families deserve more than getting by.",
-      "quote": "It is more dangerous to sit on the sidelines and stay silent when mistakes are being made.",
+      "heading": "Why I'm running.",
+      "eyebrow": "About Jeff",
       "link_label": "Read Jeff's story",
-      "link": "/about/"
+      "photo": "",
+      "type": "why",
+      "link": "/about/",
+      "photo_alt": "",
+      "quote": "It is more dangerous to sit on the sidelines and stay silent when mistakes are being made."
     },
     {
       "type": "social",
