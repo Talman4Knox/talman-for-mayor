@@ -183,7 +183,7 @@ collections:
     name: home
     file: src/_data/home.json
     fields:
-    - label: Sections (drag to reorder, add or remove)
+    - label: Sections (drag to reorder; use 'Hide this section?' to hide one without losing it)
       name: sections
       widget: list
       types:
@@ -192,6 +192,11 @@ collections:
         widget: object
         summary: Hero
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label above the name
           name: eyebrow
           widget: string
@@ -242,6 +247,11 @@ collections:
         widget: object
         summary: 'Quotes: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label
           name: eyebrow
           widget: string
@@ -265,6 +275,11 @@ collections:
         widget: object
         summary: 'Pillars: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label
           name: eyebrow
           widget: string
@@ -280,6 +295,11 @@ collections:
         widget: object
         summary: 'Challenge: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label
           name: eyebrow
           widget: string
@@ -303,6 +323,11 @@ collections:
         widget: object
         summary: 'Strategy: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label
           name: eyebrow
           widget: string
@@ -333,6 +358,11 @@ collections:
         widget: object
         summary: 'Why: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label
           name: eyebrow
           widget: string
@@ -367,6 +397,11 @@ collections:
         widget: object
         summary: 'Social: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label
           name: eyebrow
           widget: string
@@ -378,6 +413,11 @@ collections:
         widget: object
         summary: 'Form: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Heading
           name: heading
           widget: string
@@ -400,6 +440,11 @@ collections:
         widget: object
         summary: 'Text + image: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Small label (optional)
           name: eyebrow
           widget: string
@@ -438,6 +483,11 @@ collections:
         widget: object
         summary: 'Banner: {{fields.heading}}'
         fields:
+        - label: Hide this section? (keeps the text so you can turn it back on)
+          name: hide
+          widget: boolean
+          default: false
+          required: false
         - label: Heading
           name: heading
           widget: string
