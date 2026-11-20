@@ -2,7 +2,7 @@
 # Editors sign in at https://talmanforknoxville.com/admin/
 backend:
   name: git-gateway
-  branch: main
+  branch: staging
 site_url: https://talmanforknoxville.com
 display_url: https://talmanforknoxville.com
 logo_url: /assets/favicon.svg
