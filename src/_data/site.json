@@ -1,12 +1,12 @@
 {
-  "press_email": "press@talmanforknoxville.com",
+  "press_email": "info@talmanforknoxville.com",
   "draft_banner": "Draft site for internal review. Quotes, blog posts and news items are placeholders until Jeff approves them.",
   "info_email": "info@talmanforknoxville.com",
   "show_draft_banner": true,
   "social": [
     {
       "network": "Facebook",
-      "url": "https://www.facebook.com/TalmanForMayor"
+      "url": "https://www.facebook.com/profile.php?id=61577250305193"
     },
     {
       "network": "Instagram",
@@ -33,5 +33,5 @@
   "title": "Jeff Talman for Knoxville Mayor",
   "office": "Knoxville Mayor",
   "description": "Jeff Talman for Knoxville Mayor. No tax increases. Safe streets. Accountable leadership.",
-  "donate_url": "https://secure.anedot.com/REPLACE-WITH-CAMPAIGN-LINK"
+  "donate_url": "https://secure.anedot.com/talman-for-knoxville/donate"
 }
