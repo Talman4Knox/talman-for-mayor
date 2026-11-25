@@ -41,7 +41,7 @@ permalink: /about/
 
 <section class="section">
   <div class="wrap why-grid" style="align-items:flex-start">
-    <div class="why-photo">{% if about.bio_photo %}<img src="{{ about.bio_photo }}" alt="{{ about.bio_photo_alt }}">{% else %}<div class="photo-ph">[Add a photo of Jeff with family or neighbors]</div>{% endif %}</div>
+    <div class="why-photo">{% if about.bio_photo %}{% set photoSrc = about.bio_photo %}{% set photoAlt = about.bio_photo_alt %}{% set photoCrop = about.bio_photo_crop %}{% set photoDefault = "portrait 50 50 1" %}{% include "photo.njk" %}{% else %}<div class="photo-ph">[Add a photo of Jeff with family or neighbors]</div>{% endif %}</div>
     <div class="why-copy" style="gap:28px">
       <div class="stack" style="gap:12px"><span class="eyebrow">{{ about.bio_eyebrow }}</span><h2>{{ about.bio_heading }}</h2></div>
       <dl class="facts">

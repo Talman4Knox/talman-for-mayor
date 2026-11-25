@@ -10,7 +10,7 @@ pageKey: blog
   {%- if posts.length %}
     {%- set lead = posts[0] %}
     <article class="ed-lead">
-      <a class="ed-lead-img" href="{{ lead.url }}">{% if lead.data.image %}<img src="{{ lead.data.image }}" alt="">{% else %}<span class="ed-ph" aria-hidden="true">{% include "skyline.njk" %}</span>{% endif %}</a>
+      <a class="ed-lead-img" href="{{ lead.url }}">{% if lead.data.image %}{% set photoSrc = lead.data.image %}{% set photoAlt = "" %}{% set photoCrop = lead.data.image_crop %}{% set photoDefault = "landscape 50 50 1" %}{% include "photo.njk" %}{% else %}<span class="ed-ph" aria-hidden="true">{% include "skyline.njk" %}</span>{% endif %}</a>
       <div class="ed-lead-copy">
         <span class="ed-kicker">Latest · {{ lead.data.category }}</span>
         <h2><a href="{{ lead.url }}">{{ lead.data.title }}</a></h2>

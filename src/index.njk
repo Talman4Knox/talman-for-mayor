@@ -95,7 +95,7 @@ layout: base.njk
 {%- elif s.type == "why" %}
 <section class="section">
   <div class="wrap why-grid">
-    <div class="why-photo">{% if s.photo %}<img src="{{ s.photo }}" alt="{{ s.photo_alt }}">{% else %}<div class="photo-ph">[Add a photo of Jeff with family or neighbors]</div>{% endif %}</div>
+    <div class="why-photo">{% if s.photo %}{% set photoSrc = s.photo %}{% set photoAlt = s.photo_alt %}{% set photoCrop = s.photo_crop %}{% set photoDefault = "portrait 50 50 1" %}{% include "photo.njk" %}{% else %}<div class="photo-ph">[Add a photo of Jeff with family or neighbors]</div>{% endif %}</div>
     <div class="why-copy">
       <span class="eyebrow">{{ s.eyebrow }}</span>
       <h2>{{ s.heading }}</h2>
@@ -146,7 +146,7 @@ layout: base.njk
 {%- elif s.type == "text_image" %}
 <section class="section">
   <div class="wrap why-grid textimg{% if s.image_side == 'right' %} flip{% endif %}">
-    <div class="why-photo">{% if s.image %}<img src="{{ s.image }}" alt="{{ s.image_alt }}">{% endif %}</div>
+    <div class="why-photo">{% if s.image %}{% set photoSrc = s.image %}{% set photoAlt = s.image_alt %}{% set photoCrop = s.image_crop %}{% set photoDefault = "portrait 50 50 1" %}{% include "photo.njk" %}{% endif %}</div>
     <div class="why-copy">
       {% if s.eyebrow %}<span class="eyebrow">{{ s.eyebrow }}</span>{% endif %}
       <h2>{{ s.heading }}</h2>
