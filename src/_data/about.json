@@ -4,23 +4,23 @@
   "facts": [
     {
       "label": "Work",
-      "text": "24 years helping Knoxville families buy and fix up their homes."
+      "text": "24 years helping Knoxville families buy and fix up their homes.\nMortgage banker for 24 years. He's sat at hundreds of Knoxville kitchen tables and knows what a city budget means for a family budget.\nHas spent his career helping Knoxville families put down roots, one home at a time."
     },
     {
       "label": "Family",
-      "text": "[Family details]"
+      "text": "Married to Jennifer. Proud dad of Sam and Olivia and grandfather of Violet, Max, and Daniel."
     },
     {
       "label": "Faith",
-      "text": "[Church and faith community]"
+      "text": "Christian"
     },
     {
       "label": "Community",
-      "text": "[Rotary and other service]"
+      "text": "Rotarian for 35 years.\nServed on multiple boards, neighborhood associations and community leadership councils."
     },
     {
       "label": "Knoxville",
-      "text": "[Years in Knoxville, neighborhood]"
+      "text": "Has called Knoxville home for 42 years. Lives in Fourth and Gill.\nBorn in Asheville, moved to Knoxville to attend the University of Tennessee and never looked back. \nAn active resident who has watched Knoxville grow, and wants that growth to work for everyone."
     }
   ],
   "eyebrow": "About Jeff",
@@ -31,12 +31,12 @@
   "why_eyebrow": "In his own words",
   "bio_eyebrow": "Meet Jeff",
   "cta_heading": "Ready to stand with Jeff?",
+  "bio_photo_crop": "landscape 50 45 1",
   "headline": [
     "Knoxville neighbor.",
     "Not a politician."
   ],
   "signature": "Jeff",
   "bio_photo": "/assets/uploads/jeff-jennifer-209_cropped.jpg",
-  "quote": "It is more dangerous to sit on the sidelines and stay silent when mistakes are being made.",
-  "bio_photo_crop": "landscape 50 45 1"
+  "quote": "It is more dangerous to sit on the sidelines and stay silent when mistakes are being made."
 }
