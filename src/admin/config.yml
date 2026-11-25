@@ -47,6 +47,12 @@ collections:
     name: image
     widget: image
     required: false
+  - label: Position & crop this photo
+    name: image_crop
+    widget: photo_crop
+    image_field: image
+    default: wide 50 50 1
+    required: false
   - label: Post
     name: body
     widget: markdown
@@ -121,6 +127,7 @@ collections:
         label: Line
         name: line
         widget: string
+      collapsed: false
     - label: Show the draft notice at the top?
       name: show_draft_banner
       widget: boolean
@@ -213,6 +220,7 @@ collections:
             name: line
             widget: string
           hint: Each line has its own box. Use Add to add a line; commas are fine.
+          collapsed: false
         - label: Jeff's photo (cut-out on transparent background)
           name: photo
           widget: image
@@ -231,6 +239,7 @@ collections:
             name: line
             widget: string
           hint: Each line has its own box. Use Add to add a line; commas are fine.
+          collapsed: false
         - label: Intro paragraph
           name: lede
           widget: text
@@ -337,6 +346,7 @@ collections:
             name: line
             widget: string
           hint: Each line has its own box. Use Add to add a line; commas are fine.
+          collapsed: false
       - label: Strategy & Policy tiles
         name: strategy
         widget: object
@@ -399,6 +409,13 @@ collections:
           name: photo
           widget: image
           required: false
+        - label: Position & crop this photo
+          name: photo_crop
+          widget: photo_crop
+          image_field: photo
+          default: portrait 50 50 1
+          required: false
+          section_type: why
         - label: Photo description
           name: photo_alt
           widget: string
@@ -451,6 +468,7 @@ collections:
             name: line
             widget: string
           hint: Each line has its own box. Use Add to add a line; commas are fine.
+          collapsed: false
         - label: Button text
           name: button_label
           widget: string
@@ -483,6 +501,13 @@ collections:
           name: image
           widget: image
           required: false
+        - label: Position & crop this photo
+          name: image_crop
+          widget: photo_crop
+          image_field: image
+          default: portrait 50 50 1
+          required: false
+          section_type: text_image
         - label: Image description
           name: image_alt
           widget: string
@@ -538,6 +563,7 @@ collections:
         name: line
         widget: string
       hint: Each line has its own box. Use Add to add a line; commas are fine.
+      collapsed: false
     - label: Intro
       name: intro
       widget: text
@@ -570,6 +596,12 @@ collections:
     - label: Bio photo (optional)
       name: bio_photo
       widget: image
+      required: false
+    - label: Position & crop the bio photo
+      name: bio_photo_crop
+      widget: photo_crop
+      image_field: bio_photo
+      default: portrait 50 50 1
       required: false
     - label: Bio photo description
       name: bio_photo_alt
@@ -615,6 +647,7 @@ collections:
           name: line
           widget: string
         hint: Each line has its own box. Use Add to add a line; commas are fine.
+        collapsed: false
       - label: Intro (Platform page)
         name: platform_intro
         widget: text
@@ -655,6 +688,7 @@ collections:
           name: line
           widget: string
         hint: Each line has its own box. Use Add to add a line; commas are fine.
+        collapsed: false
       - label: First 100 days
         name: first_100
         widget: list
@@ -663,6 +697,7 @@ collections:
           name: line
           widget: string
         hint: Each line has its own box. Use Add to add a line; commas are fine.
+        collapsed: false
   - label: Appointees
     name: appointees
     file: src/_data/appointees.json
@@ -798,6 +833,7 @@ collections:
         name: line
         widget: string
       hint: Each line has its own box. Use Add to add a line; commas are fine.
+      collapsed: false
     - label: Thank-you message after signing up
       name: volunteer_thanks
       widget: string
@@ -815,6 +851,7 @@ collections:
         name: line
         widget: string
       hint: Each line has its own box. Use Add to add a line; commas are fine.
+      collapsed: false
     - label: Donation fine print
       name: donate_note
       widget: text

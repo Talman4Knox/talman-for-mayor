@@ -1,0 +1,3 @@
+{#- Usage: set photoSrc, photoAlt, photoCrop, photoDefault, then include this file. -#}
+{%- set cs = photoCrop | cropStyle(photoDefault) -%}
+<div class="crop-frame" style="{{ cs.frame }}"><img src="{{ photoSrc }}" alt="{{ photoAlt }}" style="{{ cs.img }}" loading="lazy"></div>

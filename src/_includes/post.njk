@@ -11,7 +11,7 @@ layout: base.njk
       <p class="ed-by">By Jeff Talman · {{ date | longDate }}</p>
     </div>
   </header>
-  {% if image %}<div class="wrap ed-figure"><img src="{{ image }}" alt=""></div>{% endif %}
+  {% if image %}<div class="wrap ed-figure">{% set photoSrc = image %}{% set photoAlt = "" %}{% set photoCrop = image_crop %}{% set photoDefault = "wide 50 50 1" %}{% include "photo.njk" %}</div>{% endif %}
   <div class="wrap ed-body">
     <div class="ed-prose">{{ content | safe }}</div>
     <div class="ed-sign">
