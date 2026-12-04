@@ -18,12 +18,12 @@
     {
       "label": "Blog",
       "url": "/blog/",
-      "show": true
+      "show": false
     },
     {
       "label": "News",
       "url": "/news/",
-      "show": true
+      "show": false
     },
     {
       "label": "Appointees",
