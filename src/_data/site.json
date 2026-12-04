@@ -2,7 +2,7 @@
   "press_email": "info@talmanforknoxville.com",
   "draft_banner": "Draft site for internal review. Quotes, blog posts and news items are placeholders until Jeff approves them.",
   "info_email": "info@talmanforknoxville.com",
-  "show_draft_banner": true,
+  "show_draft_banner": false,
   "social": [
     {
       "network": "Facebook",
