@@ -1,6 +1,6 @@
 ---
 title: Knoxville Runs on Trust
-date: 2026-12-08
+date: 2026-12-04
 category: Unity
 summary: A high-trust city is one where a handshake still means something. Where
   a contractor can start work on a neighbor's word. Where a young family can buy
