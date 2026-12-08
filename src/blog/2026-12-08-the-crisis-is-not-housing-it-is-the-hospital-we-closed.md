@@ -6,6 +6,7 @@ summary: Knoxville is the only metropolitan area in Tennessee without a
   state-run mental hospital. That is not an accident. The people did not
   disappear. It is time for honest diagnosis, real care, and jail for the
   criminals who exploit the homeless.
+image: /assets/uploads/lyonsview.jpg
 image_crop: wide 50 50 1
 ---
 The Knoxville metropolitan area is home to more than a million people and is the only metropolitan area in Tennessee without a state-run mental hospital. That is not an accident. It is a choice this state made, and Knoxville and its neighbors live with the consequences every day.
