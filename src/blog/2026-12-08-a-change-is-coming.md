@@ -1,6 +1,6 @@
 ---
 title: A Change is Coming
-date: 2026-12-08
+date: 2026-11-30
 category: Prosperity
 summary: Talman Welcomes McClung Development -- Says Knoxville Must Face What
   Destroyed the Site, Twice
