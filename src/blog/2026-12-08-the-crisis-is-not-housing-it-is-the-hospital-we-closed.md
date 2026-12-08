@@ -1,5 +1,5 @@
 ---
-title: THE CRISIS IS NOT HOUSING. IT IS THE HOSPITAL WE CLOSED.
+title: The Crisis is Not Housing. It is the Hospital We Closed.
 date: 2026-12-08
 category: Safety
 summary: Knoxville is the only metropolitan area in Tennessee without a
