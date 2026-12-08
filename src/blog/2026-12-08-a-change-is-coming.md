@@ -4,6 +4,7 @@ date: 2026-12-08
 category: Prosperity
 summary: Talman Welcomes McClung Development -- Says Knoxville Must Face What
   Destroyed the Site, Twice
+image: /assets/uploads/mclung-fire.webp
 image_crop: wide 50 50 1
 ---
 I am enthusiastic about the new housing and mixed-use development planned for the McClung Warehouses site. I am very excited that the mixed use development with an estimated 340 new homes on Jackson Avenue will join 535 homes already under construction a short walk away -- 270 at Depot and Central, 144 at MAC on Fifth, and 121 on Riella on 5th. That is nearly 900 new residences rising int his part of our city, backed by hundreds of millions of dollars of investment in Knoxville's future. This is how a city grows, and it is good news.
