@@ -18,7 +18,7 @@
     {
       "label": "Blog",
       "url": "/blog/",
-      "show": false
+      "show": true
     },
     {
       "label": "News",
