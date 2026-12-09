@@ -1,0 +1,18 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+{%- set hidden = [] -%}
+{%- for item in nav.items %}{% if not item.show and item.url != "/" %}{% set hidden = (hidden.push(item.url), hidden) %}{% endif %}{% endfor -%}
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for page in collections.all %}
+{%- if page.url %}
+{%- set ok = true -%}
+{%- for h in hidden %}{% if page.url.startsWith(h) %}{% set ok = false %}{% endif %}{% endfor -%}
+{%- if ok and page.url != "/thanks/" and not page.url.startsWith("/admin") %}
+  <url><loc>https://talmanforknoxville.com{{ page.url }}</loc></url>
+{%- endif %}
+{%- endif %}
+{%- endfor %}
+</urlset>
