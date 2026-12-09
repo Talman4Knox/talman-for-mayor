@@ -5,6 +5,7 @@ const md = markdownIt({ html: true, linkify: true });
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/admin");
+  eleventyConfig.addPassthroughCopy({ "src/root": "/" });
 
   eleventyConfig.addCollection("posts", (api) => api.getFilteredByGlob("src/blog/*.md"));
   eleventyConfig.addCollection("news", (api) => api.getFilteredByGlob("src/news/*.md"));
