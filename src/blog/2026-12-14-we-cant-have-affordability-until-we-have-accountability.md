@@ -1,5 +1,5 @@
 ---
-title: We Can't Have Affordability Until we Have Accountability
+title: We Can't Have Affordability Until We Have Accountability
 date: 2026-12-14
 category: Unity
 summary: Knox Pride is shutting down amid whistleblower complaints alleging
