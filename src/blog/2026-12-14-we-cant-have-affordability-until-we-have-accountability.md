@@ -13,21 +13,9 @@ Affordability, affordability, affordability. Apparently, that is the word of the
 
 * **Organization Closure & Whistleblower Complaints:**
 
-   According to a Dec. 11, 2026, report by 
+   According to a Dec. 11, 2026, report by *[Compass](https://compassknox.com/2026/12/11/knox-pride-closes-amid-financial-scrutiny/)*, the LGBTQ advocacy nonprofit Knox Pride is shutting down amid whistleblower complaints alleging financial mismanagement, filed with the Tennessee Comptroller’s Office, the City of Knoxville, and United Way. CEO John Camp acknowledged that the organization's board never held meetings, reviewed finances, or approved budgets.
+* **Documented Public Funds:$106,206** in government grants reported on Knox Pride’s IRS Forms 990 covering 2022–2025.
+* **$128,450** authorized by Knoxville City Council on Nov. 26, 2024, from federal Youth Homelessness Demonstration Program funds 
+* *(Note: The exact amount disbursed has not been established, and there may be overlap with the Forms 990 total above; these figures should not be added together).*
 
-  *[Compass](https://compassknox.com/2026/12/11/knox-pride-closes-amid-financial-scrutiny/)*
-
-  , the LGBTQ advocacy nonprofit Knox Pride is shutting down amid whistleblower complaints alleging financial mismanagement, filed with the Tennessee Comptroller’s Office, the City of Knoxville, and United Way. CEO John Camp acknowledged that the organization's board never held meetings, reviewed finances, or approved budgets.
-* **Documented Public Funds:$106,206**
-
-   in government grants reported on Knox Pride’s IRS Forms 990 covering 2022–2025.
-
-  **$128,450**
-
-   authorized by Knoxville City Council on Nov. 26, 2024, from federal Youth Homelessness Demonstration Program funds 
-
-  *(Note: The exact amount disbursed has not been established, and there may be overlap with the Forms 990 total above; these figures should not be added together).*
-
-  **$6,000**
-
-   in direct city grant spending in FY2024–25.
+  **$6,000** in direct city grant spending in FY2024–25.
