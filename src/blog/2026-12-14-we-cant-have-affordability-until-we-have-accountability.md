@@ -3,10 +3,9 @@ title: We Can't Have Affordability Until we Have Accountability
 date: 2026-12-14
 category: Unity
 summary: Knox Pride is shutting down amid whistleblower complaints alleging
-  financial mismanagement, filed with the Tennessee Comptroller’s Office. Every
-  dollar in this city is hard-earned by somebody. Taxpayers deserve real
-  scrutiny from City Hall, and city government needs to treat every dollar like
-  it is precious—and spend it responsibly.
+  financial mismanagement. Every dollar in this city is hard-earned by somebody.
+  Taxpayers deserve real scrutiny from City Hall, and city government needs to
+  treat every dollar like it is precious—and spend it responsibly.
 image_crop: wide 50 50 1
 ---
 Affordability, affordability, affordability. Apparently, that is the word of the year. Look at how public money was handed to Knox Pride without basic accountability. As Jesse Fox Mayshark reported in *[Compass](https://compassknox.com/2026/12/11/knox-pride-closes-amid-financial-scrutiny/)*, basic oversight was missing from day one. That is a snapshot of how this city distributes taxpayer dollars around the community—and Knoxvillians deserve to understand just how expensive it is when city government treats public funds like a tool to buy support. This makes our effort last year to defeat the proposed sales tax increase all the clearer, and all the more important. Every dollar in this city is hard-earned by somebody. Taxpayers deserve real scrutiny from City Hall, and city government needs to treat every dollar like it is precious—and spend it responsibly. 
